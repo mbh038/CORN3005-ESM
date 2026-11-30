@@ -702,7 +702,7 @@ aa & light & 11 \\
 \section{\texorpdfstring{Allele frequencies \emph{p} and
 \emph{q}}{Allele frequencies p and q}}\label{allele-frequencies-p-and-q}
 
-\begin{tcolorbox}[enhanced jigsaw, coltitle=black, bottomrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Frequency}, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, opacityback=0, opacitybacktitle=0.6, bottomtitle=1mm, toprule=.15mm, titlerule=0mm, colframe=quarto-callout-note-color-frame, left=2mm, toptitle=1mm, arc=.35mm, rightrule=.15mm, leftrule=.75mm]
+\begin{tcolorbox}[enhanced jigsaw, breakable, colback=white, leftrule=.75mm, titlerule=0mm, left=2mm, arc=.35mm, colframe=quarto-callout-note-color-frame, coltitle=black, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Frequency}, bottomrule=.15mm, opacitybacktitle=0.6, toprule=.15mm, toptitle=1mm, bottomtitle=1mm, rightrule=.15mm, opacityback=0, colbacktitle=quarto-callout-note-color!10!white]
 
 In this context, `frequency' means proportion and we will sometimes use
 the terms interchangeably. So, if an allele of a gene had a frequency of
@@ -791,7 +791,7 @@ Hence, if the Hardy-Weinberg assumptions hold, we would \emph{expect} to
 have \emph{N} x \emph{p}\textsuperscript{2} = 50 x 0.55 x 0.55 = 15.125
 homozygous AA hedgehogs.
 
-\begin{tcolorbox}[enhanced jigsaw, coltitle=black, bottomrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Meaning of the term `expected'}, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, opacityback=0, opacitybacktitle=0.6, bottomtitle=1mm, toprule=.15mm, titlerule=0mm, colframe=quarto-callout-note-color-frame, left=2mm, toptitle=1mm, arc=.35mm, rightrule=.15mm, leftrule=.75mm]
+\begin{tcolorbox}[enhanced jigsaw, breakable, colback=white, leftrule=.75mm, titlerule=0mm, left=2mm, arc=.35mm, colframe=quarto-callout-note-color-frame, coltitle=black, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Meaning of the term `expected'}, bottomrule=.15mm, opacitybacktitle=0.6, toprule=.15mm, toptitle=1mm, bottomtitle=1mm, rightrule=.15mm, opacityback=0, colbacktitle=quarto-callout-note-color!10!white]
 
 Note the usage of the word \emph{expected}. Just because we say we
 \emph{expect} 15.1 homozygous AA hedgehogs, that does not mean we would
@@ -832,7 +832,7 @@ heterozygous is 2 \emph{pq} and thus the \emph{expected} number of
 heterozygous individuals would be \emph{N} x 2 \emph{pq} = 50 x 2 x 0.55
 x 0.45 = 24.75
 
-\begin{tcolorbox}[enhanced jigsaw, coltitle=black, bottomrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Arithmetic check}, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, opacityback=0, opacitybacktitle=0.6, bottomtitle=1mm, toprule=.15mm, titlerule=0mm, colframe=quarto-callout-note-color-frame, left=2mm, toptitle=1mm, arc=.35mm, rightrule=.15mm, leftrule=.75mm]
+\begin{tcolorbox}[enhanced jigsaw, breakable, colback=white, leftrule=.75mm, titlerule=0mm, left=2mm, arc=.35mm, colframe=quarto-callout-note-color-frame, coltitle=black, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Arithmetic check}, bottomrule=.15mm, opacitybacktitle=0.6, toprule=.15mm, toptitle=1mm, bottomtitle=1mm, rightrule=.15mm, opacityback=0, colbacktitle=quarto-callout-note-color!10!white]
 
 Check that sum of the expected numbers of the three genotypes is equal
 to the populations size \emph{N} = 50.
@@ -841,9 +841,20 @@ to the populations size \emph{N} = 50.
 
 So, in summary, the expected numbers for each genotype are:
 
-\begin{longtable}[]{@{}cccc@{}}
+\begin{longtable}[]{@{}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1370}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.5068}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2877}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0685}}@{}}
 \toprule\noalign{}
-Genotype & Calculation & Expected number \emph{E} & \\
+\begin{minipage}[b]{\linewidth}\centering
+Genotype
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Calculation
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Expected number \emph{E}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+\end{minipage} \\
 \midrule\noalign{}
 \endhead
 \bottomrule\noalign{}
@@ -928,7 +939,7 @@ null prediction as ours is, or more different, if the null were true. In
 this case that means the probability of getting a \(\chi^2\) value, as
 big or bigger than the one we got.
 
-\begin{tcolorbox}[enhanced jigsaw, coltitle=black, bottomrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Degrees of freedom - optional}, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, opacityback=0, opacitybacktitle=0.6, bottomtitle=1mm, toprule=.15mm, titlerule=0mm, colframe=quarto-callout-note-color-frame, left=2mm, toptitle=1mm, arc=.35mm, rightrule=.15mm, leftrule=.75mm]
+\begin{tcolorbox}[enhanced jigsaw, breakable, colback=white, leftrule=.75mm, titlerule=0mm, left=2mm, arc=.35mm, colframe=quarto-callout-note-color-frame, coltitle=black, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Degrees of freedom - optional}, bottomrule=.15mm, opacitybacktitle=0.6, toprule=.15mm, toptitle=1mm, bottomtitle=1mm, rightrule=.15mm, opacityback=0, colbacktitle=quarto-callout-note-color!10!white]
 
 \textbf{tldr}: In Hardy-Weinberg problems such as this, with two alleles
 and three genotypes, there is \textbf{one} degree of freedom.
@@ -973,10 +984,10 @@ df.
 
 \caption{\label{fig-chi-square-pdf}A Chi-square probability density
 function for one degree of freedom. The total area under the curve is
-one and the area under it between any two values of \(\chi^2\) is the
-probability of \(\chi^2\) being in that range. The area shaded blue is
-the area under the curve to the right of the \(\chi^2\) value of 0.25.
-This is the probsbility of getting a \(\chi^2\) value of 0.25 or
+one and the area under it between any two values of \(\\chi^2\) is the
+probability of \(\\chi^2\) being in that range. The area shaded blue is
+the area under the curve to the right of the \(\\chi^2\) value of 0.25.
+This is the probability of getting a \(\\chi^2\) value of 0.25 or
 greater, and thus is the probability of getting genotype counts as
 different, or more different, from the Hardy-Weinberg predictions as the
 ones we got}
@@ -1098,7 +1109,7 @@ quickly through the gel used in the electrophoresis and one migrates
 slowly. In the following, we use F to denote the allele that codes for
 the fast protein and S for the one that codes for the slow.
 
-\begin{tcolorbox}[enhanced jigsaw, coltitle=black, bottomrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Eider duck albumen polymorphism}, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, opacityback=0, opacitybacktitle=0.6, bottomtitle=1mm, toprule=.15mm, titlerule=0mm, colframe=quarto-callout-note-color-frame, left=2mm, toptitle=1mm, arc=.35mm, rightrule=.15mm, leftrule=.75mm]
+\begin{tcolorbox}[enhanced jigsaw, breakable, colback=white, leftrule=.75mm, titlerule=0mm, left=2mm, arc=.35mm, colframe=quarto-callout-note-color-frame, coltitle=black, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Eider duck albumen polymorphism}, bottomrule=.15mm, opacitybacktitle=0.6, toprule=.15mm, toptitle=1mm, bottomtitle=1mm, rightrule=.15mm, opacityback=0, colbacktitle=quarto-callout-note-color!10!white]
 
 \textbf{Key details about the alleles and associated research}:
 
@@ -1168,7 +1179,7 @@ alleles.}\label{calculation-of-frequencies-of-f-and-s-alleles.}
 Let us use \emph{p} to denote the frequency of the F allele and \emph{q}
 to denote the frequency of the S allele.
 
-\begin{tcolorbox}[enhanced jigsaw, coltitle=black, bottomrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Frequency}, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, opacityback=0, opacitybacktitle=0.6, bottomtitle=1mm, toprule=.15mm, titlerule=0mm, colframe=quarto-callout-note-color-frame, left=2mm, toptitle=1mm, arc=.35mm, rightrule=.15mm, leftrule=.75mm]
+\begin{tcolorbox}[enhanced jigsaw, breakable, colback=white, leftrule=.75mm, titlerule=0mm, left=2mm, arc=.35mm, colframe=quarto-callout-note-color-frame, coltitle=black, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Frequency}, bottomrule=.15mm, opacitybacktitle=0.6, toprule=.15mm, toptitle=1mm, bottomtitle=1mm, rightrule=.15mm, opacityback=0, colbacktitle=quarto-callout-note-color!10!white]
 
 In this context, `frequency' means proportion. So, if an allele of a
 gene had a frequency of 0.64 that would mean that 64\% of the alleles of
@@ -1378,13 +1389,13 @@ like:
 
 \caption{\label{fig-chi-square-pdf-eider}A Chi-square probability
 density function for one degree of freedom. The total area under the
-curve is one and the area under it between any two values of \(\chi^2\)
-is the probability of \(\chi^2\) being in that range. The area shaded
-blue is the area under the curve to the right of the \(\chi^2\) value of
-0.524. This is the probsbility of getting a \(\chi^2\) value of 0.524 or
-greater, and thus is the probability of getting genotype numbers as
-different, or more different, from the Hardy-Weinberg predictions as the
-ones we got}
+curve is one and the area under it between any two values of \(\\chi^2\)
+is the probability of \(\\chi^2\) being in that range. The area shaded
+blue is the area under the curve to the right of the \(\\chi^2\) value
+of 0.524. This is the probsbility of getting a \(\\chi^2\) value of
+0.524 or greater, and thus is the probability of getting genotype
+numbers as different, or more different, from the Hardy-Weinberg
+predictions as the ones we got.}
 
 \end{figure}%
 
