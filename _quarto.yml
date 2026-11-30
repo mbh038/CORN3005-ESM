@@ -10,6 +10,9 @@ book:
   page-footer: CC-BY-SA-4.0 (2025) Michael Hunt
   chapters:
     - index.qmd
+    - Hardy-Weinberg/hardy-weinberg.qmd
+    - Hardy-Weinberg/hardy-weinberg_example.qmd
+    - Hardy-Weinberg/hardy-weinberg-chisq-eider-duck.qmd
     - simple_climate_model.qmd
     - PVA_grizzly.qmd
     - references.qmd
