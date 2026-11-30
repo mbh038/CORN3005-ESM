@@ -1,0 +1,2399 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  letterpaper,
+  DIV=11,
+  numbers=noendperiod]{scrreprt}
+
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else  
+    % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\setcounter{secnumdepth}{5}
+% Make \paragraph and \subparagraph free-standing
+\makeatletter
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}{
+    \@ifstar
+      \xxxParagraphStar
+      \xxxParagraphNoStar
+  }
+  \newcommand{\xxxParagraphStar}[1]{\oldparagraph*{#1}\mbox{}}
+  \newcommand{\xxxParagraphNoStar}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}{
+    \@ifstar
+      \xxxSubParagraphStar
+      \xxxSubParagraphNoStar
+  }
+  \newcommand{\xxxSubParagraphStar}[1]{\oldsubparagraph*{#1}\mbox{}}
+  \newcommand{\xxxSubParagraphNoStar}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+\makeatother
+
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{241,243,245}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.40,0.45,0.13}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{\textit{#1}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\ExtensionTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.28,0.35,0.67}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.46,0.62}{#1}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.68,0.00,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{\textcolor[rgb]{0.00,0.23,0.31}{#1}}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.07,0.07,0.07}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.13,0.47,0.30}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.37,0.37,0.37}{\textit{#1}}}
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+% definitions for citeproc citations
+\NewDocumentCommand\citeproctext{}{}
+\NewDocumentCommand\citeproc{mm}{%
+  \begingroup\def\citeproctext{#2}\cite{#1}\endgroup}
+\makeatletter
+ % allow citations to break across lines
+ \let\@cite@ofmt\@firstofone
+ % avoid brackets around text for \cite:
+ \def\@biblabel#1{}
+ \def\@cite#1#2{{#1\if@tempswa , #2\fi}}
+\makeatother
+\newlength{\cslhangindent}
+\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}
+\setlength{\csllabelwidth}{3em}
+\newenvironment{CSLReferences}[2] % #1 hanging-indent, #2 entry-spacing
+ {\begin{list}{}{%
+  \setlength{\itemindent}{0pt}
+  \setlength{\leftmargin}{0pt}
+  \setlength{\parsep}{0pt}
+  % turn on hanging indent if param 1 is 1
+  \ifodd #1
+   \setlength{\leftmargin}{\cslhangindent}
+   \setlength{\itemindent}{-1\cslhangindent}
+  \fi
+  % set entry spacing
+  \setlength{\itemsep}{#2\baselineskip}}}
+ {\end{list}}
+\usepackage{calc}
+\newcommand{\CSLBlock}[1]{\hfill\break\parbox[t]{\linewidth}{\strut\ignorespaces#1\strut}}
+\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{colortbl}
+\usepackage{pdflscape}
+\usepackage{tabularx}
+\usepackage{xltabular}
+\usepackage{threeparttable}
+\usepackage{threeparttablex}
+\usepackage[normalem]{ulem}
+\usepackage{makecell}
+\usepackage{xcolor}
+\KOMAoption{captions}{tableheading}
+\makeatletter
+\@ifpackageloaded{tcolorbox}{}{\usepackage[skins,breakable]{tcolorbox}}
+\@ifpackageloaded{fontawesome5}{}{\usepackage{fontawesome5}}
+\definecolor{quarto-callout-color}{HTML}{909090}
+\definecolor{quarto-callout-note-color}{HTML}{0758E5}
+\definecolor{quarto-callout-important-color}{HTML}{CC1914}
+\definecolor{quarto-callout-warning-color}{HTML}{EB9113}
+\definecolor{quarto-callout-tip-color}{HTML}{00A047}
+\definecolor{quarto-callout-caution-color}{HTML}{FC5300}
+\definecolor{quarto-callout-color-frame}{HTML}{acacac}
+\definecolor{quarto-callout-note-color-frame}{HTML}{4582ec}
+\definecolor{quarto-callout-important-color-frame}{HTML}{d9534f}
+\definecolor{quarto-callout-warning-color-frame}{HTML}{f0ad4e}
+\definecolor{quarto-callout-tip-color-frame}{HTML}{02b875}
+\definecolor{quarto-callout-caution-color-frame}{HTML}{fd7e14}
+\makeatother
+\makeatletter
+\@ifpackageloaded{bookmark}{}{\usepackage{bookmark}}
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\AtBeginDocument{%
+\ifdefined\contentsname
+  \renewcommand*\contentsname{Table of contents}
+\else
+  \newcommand\contentsname{Table of contents}
+\fi
+\ifdefined\listfigurename
+  \renewcommand*\listfigurename{List of Figures}
+\else
+  \newcommand\listfigurename{List of Figures}
+\fi
+\ifdefined\listtablename
+  \renewcommand*\listtablename{List of Tables}
+\else
+  \newcommand\listtablename{List of Tables}
+\fi
+\ifdefined\figurename
+  \renewcommand*\figurename{Figure}
+\else
+  \newcommand\figurename{Figure}
+\fi
+\ifdefined\tablename
+  \renewcommand*\tablename{Table}
+\else
+  \newcommand\tablename{Table}
+\fi
+}
+\@ifpackageloaded{float}{}{\usepackage{float}}
+\floatstyle{ruled}
+\@ifundefined{c@chapter}{\newfloat{codelisting}{h}{lop}}{\newfloat{codelisting}{h}{lop}[chapter]}
+\floatname{codelisting}{Listing}
+\newcommand*\listoflistings{\listof{codelisting}{List of Listings}}
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
+\makeatother
+
+\usepackage{bookmark}
+
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same} % disable monospaced font for URLs
+\hypersetup{
+  pdftitle={CORN3005-ESM},
+  pdfauthor={Michael Hunt},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+
+\title{CORN3005-ESM}
+\author{Michael Hunt}
+\date{2025-09-28}
+
+\begin{document}
+\maketitle
+
+\renewcommand*\contentsname{Table of contents}
+{
+\hypersetup{linkcolor=}
+\setcounter{tocdepth}{2}
+\tableofcontents
+}
+
+\bookmarksetup{startatroot}
+
+\chapter*{Preface}\label{preface}
+\addcontentsline{toc}{chapter}{Preface}
+
+\markboth{Preface}{Preface}
+
+Source materials for the module CORN3005 Environmental Systems Modelling
+will appear here.
+
+\bookmarksetup{startatroot}
+
+\chapter{Hardy-Weinberg Equilibrium}\label{hardy-weinberg-equilibrium}
+
+\begin{itemize}
+\item
+  When a population is in Hardy-Weinberg equilibrium for a gene, it is
+  not evolving for that gene, and allele frequencies for that gene will
+  stay the same across generations.
+\item
+  For a population to actually be in Hardy-Weinberg equilibrium, five
+  things must be at least approximately true at once:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    no mutation
+  \item
+    random mating
+  \item
+    no gene flow
+  \item
+    infinite population size
+  \item
+    no selection.
+  \end{itemize}
+\end{itemize}
+
+These are often referred to as the Hardy-Weinberg assumptions.
+
+\section{Violation of HW assumptions}\label{violation-of-hw-assumptions}
+
+\begin{itemize}
+\item
+  If the assumptions are not met for a gene, the population may evolve
+  for that gene (the gene's allele frequencies may change).
+\item
+  Reasons for evolution correspond to violations of different
+  Hardy-Weinberg assumptions. They are:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    mutation
+  \item
+    non-random mating
+  \item
+    gene flow
+  \item
+    finite population size (genetic drift)
+  \item
+    natural selection
+  \end{itemize}
+\end{itemize}
+
+\section{Evolution is the Norm}\label{evolution-is-the-norm}
+
+\begin{itemize}
+\tightlist
+\item
+  In nature, populations are usually evolving.
+\item
+  All of these populations are likely to be evolving for at least some
+  of their genes.
+\item
+  Evolution means that a population is changing in its genetic makeup
+  over generations.
+\item
+  Sometimes, this type of change is due to natural selection. Other
+  times, it comes from migration of new organisms into the population,
+  or from random events---the evolutionary ``luck of the draw.''
+\end{itemize}
+
+\section{Hardy-Weinberg Equilibrium}\label{hardy-weinberg-equilibrium-1}
+
+What does it look like when a population is not evolving?
+
+\begin{itemize}
+\tightlist
+\item
+  If a population is in a state called \textbf{Hardy-Weinberg
+  equilibrium}, the frequencies of alleles, or gene versions, and
+  genotypes, or sets of alleles, in that population will stay the same
+  over generations
+\item
+  They will also satisfy the Hardy-Weinberg equation.
+\item
+  Evolution is a change in allele frequencies in a population over time
+  - so a population in Hardy-Weinberg equilibrium is not evolving.
+\end{itemize}
+
+\section{Beetle example}\label{beetle-example}
+
+Imagine we have a large population of beetles.
+
+\begin{itemize}
+\tightlist
+\item
+  This population is infinitely large. Or, at least, large enough that
+  it can be treated as such.
+\item
+  \textbf{Phenotype}: The beetles of our infinitely large population
+  come in two colours, dark grey and light grey.
+\item
+  Their colour is determined by the A gene.
+\item
+  \textbf{Genotype}: AA and Aa beetles are dark grey, and aa beetles are
+  light grey.
+\end{itemize}
+
+\section{Allele Frequencies}\label{allele-frequencies}
+
+Suppose the A allele has a frequency of 0.3, while the a allele has a
+frequency of 0.7.
+
+\begin{itemize}
+\tightlist
+\item
+  If a population is in Hardy-Weinberg equilibrium, genotype frequencies
+  will be related to allele frequencies by the Hardy-Weinberg equation,
+  which we will soon meet.
+\item
+  So, we can predict the genotype frequencies we'd expect to see (if the
+  population is in Hardy-Weinberg equilibrium) by plugging in allele
+  frequencies as shown below:
+\end{itemize}
+
+\section{Hardy Weinberg Equation}\label{hardy-weinberg-equation}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Hardy-Weinberg/images/hardy_weinberg1.png}}
+
+\section{The next generation?}\label{the-next-generation}
+
+Let's imagine that these are, in fact, the genotype frequencies we see
+in our beetle population:
+
+\[9\% \text{AA}, \quad 42\% \text{Aa}, \quad 49\% \text{aa}\]
+
+\begin{itemize}
+\tightlist
+\item
+  This means that the beetles are in Hardy-Weinberg equilibrium!
+\item
+  Now, let's imagine that the beetles reproduce to make a next
+  generation.
+\item
+  What will the allele and genotype frequencies will be in that
+  generation?
+\end{itemize}
+
+\section{Assumptions made}\label{assumptions-made}
+
+\begin{itemize}
+\item
+  \textbf{None of the genotypes is any better than the others at
+  surviving or getting mates}. ie the frequency of A and a alleles in
+  the pool of gametes (sperm and eggs) that meet to make the next
+\item
+  \textbf{The beetles mate randomly (as opposed to, say, black beetles
+  preferring other black beetles)}. ie reproduction is the result of two
+  random events: selection of a sperm from the population's gene pool
+  and selection of an egg from the same gene pool. The probability of
+  getting any offspring genotype is just the probability of getting the
+  egg and sperm combinations that produce that genotype.
+\end{itemize}
+
+\section{The next generation}\label{the-next-generation-1}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Hardy-Weinberg/images/hardy_weinberg2.png}}
+
+\section{In summary}\label{in-summary}
+
+What we've just seen is the essence of Hardy-Weinberg equilibrium.
+
+\begin{itemize}
+\tightlist
+\item
+  \emph{If} alleles in the gamete pool exactly mirror those in the
+  parent generation, \emph{and}
+\item
+  \emph{if} they meet up randomly (in an infinitely large number of
+  events), \emph{then}
+\end{itemize}
+
+there is no reason---in fact, no way---for allele and genotype
+frequencies to change from one generation to the next.
+
+\section{A population in Hardy-Weinberg equilibrium is not
+evolving}\label{a-population-in-hardy-weinberg-equilibrium-is-not-evolving}
+
+\begin{itemize}
+\item
+  In the absence of other factors, you can imagine this process
+  repeating over and over, generation after generation, keeping allele
+  and genotype frequencies the same.
+\item
+  Since evolution is a change in allele frequencies in a population over
+  generations, a population in Hardy-Weinberg equilibrium is, by
+  definition, not evolving.
+\end{itemize}
+
+\section{Is Hardy-Weinburg equilibrium
+realistic?}\label{is-hardy-weinburg-equilibrium-realistic}
+
+\begin{itemize}
+\item
+  Populations are usually not in Hardy-Weinberg equilibrium (at least,
+  not for all of the genes in their genome).
+\item
+  Instead, populations tend to evolve: the allele frequencies of at
+  least some of their genes change from one generation to the next.
+\item
+  If a population's allele and genotype frequencies are changing over
+  generations (or if the allele and genotype frequencies don't match the
+  predictions of the Hardy-Weinberg equation), the question is: why?
+\end{itemize}
+
+\section{Hardy-Weinberg assumptions}\label{hardy-weinberg-assumptions}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{No mutation}. No new alleles are generated by mutation, nor
+  are genes duplicated or deleted.
+\item
+  \textbf{Random mating}. Organisms mate randomly with each other, with
+  no preference for particular genotypes.
+\item
+  \textbf{No gene flow}. Neither individuals nor their gametes (e.g.,
+  windborne pollen) enter or exit the population.
+\item
+  \textbf{Very large population size}. The population should be
+  effectively infinite in size.
+\item
+  \textbf{No natural selection}. All alleles confer equal fitness (make
+  organisms equally likely to survive and reproduce).
+\end{itemize}
+
+\section{What if the assumptions are not
+met?}\label{what-if-the-assumptions-are-not-met}
+
+\begin{itemize}
+\tightlist
+\item
+  If any one of these assumptions is not met, the population will not be
+  in Hardy-Weinberg equilibrium.
+\item
+  Instead, it may evolve: allele frequencies may change from one
+  generation to the next.
+\item
+  Allele and genotype frequencies within a single generation may also
+  fail to satisfy the Hardy-Weinberg equation
+\end{itemize}
+
+\section{Would all genes satisfy
+H-W?}\label{would-all-genes-satisfy-h-w}
+
+We can think about Hardy-Weinberg equilibrium in two ways: for just one
+gene, or for all the genes in the genome.
+
+\begin{itemize}
+\tightlist
+\item
+  For just one gene, we could check whether the above criteria are true.
+  For example, we would ask if there were mutations in that gene, or if
+  organisms mated randomly with regards to their genotype for that gene.
+\item
+  If we look at all the genes in the genome, the conditions have to be
+  met for every single gene. While it's possible that the conditions
+  will be more or less met for a single gene under certain
+  circumstances, it's very unlikely that they would be met for all the
+  genes in the genome.
+\end{itemize}
+
+So, while a population may be in Hardy-Weinberg equilibrium for some
+genes (not evolving for those genes), it's unlikely to be in
+Hardy-Weinberg equilibrium for all of its genes (not evolving at all).
+
+\section{Mechanisms of evolution :
+Mutation}\label{mechanisms-of-evolution-mutation}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Hardy-Weinberg/images/hardy weinburg3.png}}
+
+\begin{itemize}
+\tightlist
+\item
+  Mutation is the original source of all genetic variation, but the
+  mutation rate for most organisms is pretty low.
+\item
+  So, the impact of brand-new mutations on allele frequencies from one
+  generation to the next is usually not large.
+\item
+  However, natural selection acting on the results of a mutation can be
+  a powerful mechanism of evolution!
+\end{itemize}
+
+\section{Non-random mating.}\label{non-random-mating.}
+
+\pandocbounded{\includegraphics[keepaspectratio]{Hardy-Weinberg/images/hardy weinburg4.png}}
+
+In non-random mating, organisms may prefer to mate with others of the
+same genotype or of different genotypes. Non-random mating won't make
+allele frequencies in the population change by itself, though it can
+alter genotype frequencies. This keeps the population from being in
+Hardy-Weinberg equilibrium, but it's debatable whether it counts as
+evolution, since the allele frequencies are staying the same.
+
+\section{Gene flow.}\label{gene-flow.}
+
+Gene flow involves the movement of genes into or out of a population,
+due to either the movement of individual organisms or their gametes
+(eggs and sperm, e.g., through pollen dispersal by a plant). Organisms
+and gametes that enter a population may have new alleles, or may bring
+in existing alleles but in different proportions than those already in
+the population. Gene flow can be a strong agent of evolution.
+
+\pandocbounded{\includegraphics[keepaspectratio]{Hardy-Weinberg/images/hardy weinburg5.png}}
+
+\section{Non-infinite population size (genetic
+drift).}\label{non-infinite-population-size-genetic-drift.}
+
+Genetic drift involves changes in allele frequency due to chance events
+-- literally, ``sampling error'' in selecting alleles for the next
+generation. Drift can occur in any population of non-infinite size, but
+it has a stronger effect on small populations.
+
+\pandocbounded{\includegraphics[keepaspectratio]{Hardy-Weinberg/images/hardy_weinberg6.png}}
+
+\section{Natural selection.}\label{natural-selection.}
+
+Finally, the most famous mechanism of evolution! Natural selection
+occurs when one allele (or combination of alleles of different genes)
+makes an organism more or less fit, that is, able to survive and
+reproduce in a given environment. If an allele reduces fitness, its
+frequency will tend to drop from one generation to the next.
+
+\pandocbounded{\includegraphics[keepaspectratio]{Hardy-Weinberg/images/hardy_weinberg7.png}}
+
+\section{Example calculations}\label{example-calculations}
+
+\subsection{Calculate allele frequencies from phenotype
+frequencies}\label{calculate-allele-frequencies-from-phenotype-frequencies}
+
+Suppose in tigers there is a gene for fur colour with alleles \emph{O}
+and \emph{w}, \emph{O} being dominant and \emph{w} being recessive.
+Individuals with genotype \emph{AA} or \emph{Aw} have orange fur, while
+only those individuals that are homozygous in the recessive gene
+\emph{ww} have white fur.
+
+Consider a small population of 15 of these tigers, 10 of which have
+orange fur, while 5 have white fur.
+
+!. What are the possible genotypes of the orange tigers? 2. What are the
+possible genotypes of the white tigers?
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  What are the allele frequencies? That is, for the fur colour gene,
+  what proportion of the alleles in the population is the dominant type
+  \emph{W} and what proportion is the recessive type \emph{w}
+\item
+  If this population was in Hardy-Weinberg equilibrium, what would be
+  the frequencies of the possible genotypes \emph{AA}, \emph{Aw} and
+  \emph{ww}?
+\end{enumerate}
+
+\bookmarksetup{startatroot}
+
+\chapter{Hardy-Weinberg example one: hedgehog
+spines}\label{hardy-weinberg-example-one-hedgehog-spines}
+
+Suppose hedgehogs have a gene for spine colouration that has two
+alleles, A and a. Let allele A be dominant and give dark coloured
+spines, while allele a is recessive and gives light coloured spines.
+
+Hence there are two \textbf{phenotypes} - hedgehogs with dark spines and
+hedgehogs with light coloured spines.
+
+A sample of \emph{N} = 50 hedgehogs is gathered, through arrivals at a
+local rescue centre. Of these it is found that 39 have dark spines and
+11 have light spines.
+
+What about the \textbf{genotypes} of these hedgehogs? Given that there
+are two alleles of this gene, and that each individual has two copies of
+the allele, three genotypes are possible: Homozygous AA, heterozygous Aa
+and homozygous aa. Further, the total number of alleles in the sample
+must be 2* \emph{N} = 100
+
+We know that the hedgehogs with light coloured spines must be homozygous
+in the recessive allele aa. If they had even a single copy of the
+dominant A allele, they would have dark coloured spines.
+
+The 39 dark coloured hedgehogs must have genotype AA or Aa, but we
+cannot tell from simple observation how many of each there are among all
+39.
+
+To determine the genotype counts among the dark hedgehogs, we send
+genetic material away to a genetic sequencing lab.They tell us that
+there are 16 homozygous AA hedgehogs and 23 heterozygous Aa hedgehogs.
+We know already that the other 11 hedgehogs, the ones that have light
+coloured spines, are of genotype aa, the only psossibl other genotype.
+So, in summary, our populations consists of
+
+\begin{longtable}[]{@{}ccc@{}}
+\toprule\noalign{}
+Genotype & Phenotype & Count \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+AA & dark & 16 \\
+Aa & dark & 23 \\
+aa & light & 11 \\
+\end{longtable}
+
+\section{\texorpdfstring{Allele frequencies \emph{p} and
+\emph{q}}{Allele frequencies p and q}}\label{allele-frequencies-p-and-q}
+
+\begin{tcolorbox}[enhanced jigsaw, coltitle=black, bottomrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Frequency}, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, opacityback=0, opacitybacktitle=0.6, bottomtitle=1mm, toprule=.15mm, titlerule=0mm, colframe=quarto-callout-note-color-frame, left=2mm, toptitle=1mm, arc=.35mm, rightrule=.15mm, leftrule=.75mm]
+
+In this context, `frequency' means proportion and we will sometimes use
+the terms interchangeably. So, if an allele of a gene had a frequency of
+0.64 that would mean that 64\% of the alleles of that gene were of that
+type. When there are two alleles of a gene, their frequencies are
+commonly referred to as p and q, with p usually denoting the dominant
+allele, if there is one. The frequencies of all the alleles of a gene
+must add up to one.
+
+\end{tcolorbox}
+
+Nor do we know how many alleles of type A there are, and how many of
+type a there are among the total of 100 alleles altogether. We will find
+it more useful to think anyway not of the number of A or of a alleles in
+the sample, but of the \emph{proportion} of all of them that are A and
+the proportion that are a. Following convention, we will use \emph{p} to
+denote the proportion of all the alleles that is the dominant one, A in
+this case, and \emph{q} to denote the proportion of all alleles that are
+the recessive allele (a, in this case). Since every allele is either A
+or a, we know that the two proportions must add up to 1:
+
+\[p+q = 1\]
+
+To determine each of p and q, we need to divide the total number of A
+alleles by the total number of alleles of either type. This latter
+number, we know, is 2N = 100, since each hedgehog has two alleles,
+either AA, Aa or aa. To determine the number of A alleles, we recall
+that each dark hedgehog that is homozygous AA will have two of these,
+while each hedgehog that is heterozygous Aa will have one. Thus,
+
+\[
+\begin{align*}
+p&=\frac{\text{Total number of A alleles}}{\text{Total number of alleles}}\\
+&=\frac{2 AA + Aa}{2N}\\
+&=\frac{2\times 16 + 23}{2\times 50}\\
+&=\frac{55}{100}\\
+&=0.55
+\end{align*}
+\]
+
+where, here, AA denotes the number of individuals with genotype AA, Aa
+the number with genotype Aa and aa the number with genotype aa. A
+similar calculation for the a allele yields:
+
+\[
+\begin{align*}
+q&=\frac{\text{Total number of a alleles}}{\text{Total number of alleles}}\\
+&=\frac{2 aa + Aa}{2N}\\
+&=\frac{2\times 11 + 23}{2\times 50}\\
+&=\frac{45}{100}\\
+&=0.45
+\end{align*}
+\] We note that our values for p and q do add up to one, as they
+should..
+
+\section{Hardy-Weinberg expected values for the genotype
+counts}\label{hardy-weinberg-expected-values-for-the-genotype-counts}
+
+So far, all the numberss observed or calculated are true for this
+population of hedgehogs, whether that is the number of each phenotype or
+genotype, or the allele propotions p and q.
+
+Now we calculate the genotype numbers we would \emph{expect} if the
+Hardy-Weinberg assumptions hold. To imagine what this means, it helps
+here to think of the population of hedgehogs as arising from two big
+bags, one full of \emph{N} male gametes, the other full of \emph{N}
+female gametes. Each of the gametes will contain one copy of the
+chromosome on which our gene for spine colour sits (and also one copy of
+all the other chromosomes, but we can ignore them here). A proportion p
+of these gametes will have the A allele for our gene and a proportion q
+will have the a allele. This is true overall, and if the population is
+very large (another Hardy-Weinberg assumption) this will be separately
+true for both the female and the male gametes. Each hedgehog arises from
+the union of one female and one male gamete. Under the Hardy-Weinberg
+assumption of random mating throughout the population, each of these
+gametes is chosen randomly from its respective bag. The probability that
+any female gamete drawn from its bag has allele A is p.~The same is true
+for the male gamete. Hence the probability that a hedgehog in our
+population has genotype AA is p\textsuperscript{2}. Hence the proportion
+of the population that we can \emph{expect} to have this genotype is
+also p\textsuperscript{2}, and hence too, the number of hedgehogs we
+would expect to have this genotype is this proportion multiplied by the
+total size N of the population.
+
+Hence, if the Hardy-Weinberg assumptions hold, we would \emph{expect} to
+have \emph{N} x \emph{p}\textsuperscript{2} = 50 x 0.55 x 0.55 = 15.125
+homozygous AA hedgehogs.
+
+\begin{tcolorbox}[enhanced jigsaw, coltitle=black, bottomrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Meaning of the term `expected'}, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, opacityback=0, opacitybacktitle=0.6, bottomtitle=1mm, toprule=.15mm, titlerule=0mm, colframe=quarto-callout-note-color-frame, left=2mm, toptitle=1mm, arc=.35mm, rightrule=.15mm, leftrule=.75mm]
+
+Note the usage of the word \emph{expected}. Just because we say we
+\emph{expect} 15.1 homozygous AA hedgehogs, that does not mean we would
+necessarily get exactly that many (even if fractional hedgehogs were
+possible!) even if the Hardy-Weinberg assumptions were met. It works
+probablistically. If a proportion p of the gametes of each sex contain
+allele A, then the probability that an individual hedgehog will have
+genotype AA is p\textsuperscript{2} = 0.303, assuming the H-W
+assumptions apply. In an infinitely large population of hedgehogs, the
+proportion that actually had that genotype would also be
+\emph{p}\textsuperscript{2}, but in a finate population, especially one
+that was small, there would very likely be deviation eiather side of
+this \emph{expected} proportion. In the same way, if we had a fair coin,
+we would \emph{expect} to get heads roughly 50\% 0f the time if we
+tossed it a million or a squillion times, but would not be phased if we
+got a number slightly different from that when we tossed it a few times.
+Each toss could go either way.
+
+The thing is, how far off the \emph{expected} number of AA alleles, coin
+tosses that turned up heads or whatever can we get in our
+\emph{observed} numbers before we can no longer credibly hold on to our
+belief that the hedgehogs are in Hardy-Weinberg equilibrium or that the
+coin is not fair?
+
+That is what we turn to next.
+
+\end{tcolorbox}
+
+The expected number of homozygous aa individuals would likewise be
+\emph{N} x \emph{q}\textsuperscript{2} = 50 x 0.45 x 0.45 = 10.125
+
+Heterozygous individuals can be formed by getting an A allele from the
+male gamete and an a allele from the female gamete, or the reverse.
+Either way, the probability of that happening if Hardy-Weinberg holds
+and the gametes are selected randomly from their respective bags is
+\emph{pq}, so that the total probability of an individual being
+heterozygous is 2 \emph{pq} and thus the \emph{expected} number of
+heterozygous individuals would be \emph{N} x 2 \emph{pq} = 50 x 2 x 0.55
+x 0.45 = 24.75
+
+\begin{tcolorbox}[enhanced jigsaw, coltitle=black, bottomrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Arithmetic check}, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, opacityback=0, opacitybacktitle=0.6, bottomtitle=1mm, toprule=.15mm, titlerule=0mm, colframe=quarto-callout-note-color-frame, left=2mm, toptitle=1mm, arc=.35mm, rightrule=.15mm, leftrule=.75mm]
+
+Check that sum of the expected numbers of the three genotypes is equal
+to the populations size \emph{N} = 50.
+
+\end{tcolorbox}
+
+So, in summary, the expected numbers for each genotype are:
+
+\begin{longtable}[]{@{}cccc@{}}
+\toprule\noalign{}
+Genotype & Calculation & Expected number \emph{E} & \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+AA & \emph{N} x \emph{p}\textsuperscript{2} = 50 x 0.55 x 0.55 & 15.125
+& \\
+Aa & \emph{N} x 2 \emph{pq} = 50 x 2 x 0.55 x 0.45 & 24.75 & \\
+aa & \emph{N} x \emph{q}\textsuperscript{2} = 50 x 0.45 x 0.45 & 10.125
+& \\
+\end{longtable}
+
+\section{Compare observed with expected
+numbers}\label{compare-observed-with-expected-numbers}
+
+So now we have our \emph{expected} counts \emph{E} for the three
+genotypes, if the population is in Hardy-Weiberg equilibrium, that we
+can compare with the actual \emph{observed} counts \emph{O}:
+
+\begin{longtable}[]{@{}cccc@{}}
+\toprule\noalign{}
+Genotype & Phenotype & Observed count \emph{O} & Expected count
+\emph{E} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+AA & dark & 16 & 15.125 \\
+Aa & dark & 23 & 24.75 \\
+aa & light & 11 & 10.125 \\
+\end{longtable}
+
+The observed and the expected countss for each genotype are not exactly
+equal, but we should not be surprised by that. Are they, though, so far
+apart that we can no longer credibly believe that this hedgehog
+population is in Hardy-Weinberg equilibrium for the gene for spine
+colouration?
+
+To find out, we need to use a \textbf{Chi-Square Goodness of Fit Test}.
+
+\section{Chi-Square Goodness of Fit
+Test}\label{chi-square-goodness-of-fit-test}
+
+The idea of this test is, first, to create a measure, the so-called
+chi-square statistic, of how far the observed genotype counts are from
+the expected counts, under a null hypothesis that the Hardy-Weinberg
+conditions are met and, second, to determine how likely it is that that
+difference would be as large as it is, or larger, if the null hypothesis
+were true.
+
+Let us calculate the Chi-square statistic, denoted as \(\chi^2\). To do
+this we take the difference betwen the observed and expected number for
+each of the genotypes, we square this difference and then we divide by
+the expected number for the genotype. Then we add all these terms
+together:
+
+\[
+\begin{align*}
+\chi^2 &= {\frac{(O-E)^2}{E}}_\text{AA} + {\frac{(O-E)^2}{E}}_\text{Aa} + {\frac{(O-E)^2}{E}}_\text{aa}\\
+&=\frac{(16-15.125)^2}{15.125} +\frac{(23-24.75)^2}{24.75} + \frac{(11-10.125)^2}{10.125}\\
+&= 0.0506 + 0.124 + 0.076\\
+&= 0.250
+\end{align*}\\
+\] Note that this expression for \(\chi^2\) is indeed a measure of how
+far the observed counts differ from the expected values, under the null
+of HW being true for this case. The more the observed counts differ from
+the expected values, the bigger \(\chi^2\) becomes. If they were exactly
+equal to the expected values then \(\chi^2\) would be equal to zero.
+Note too that \(\chi^2\) can never be zero, since it is the sum of terms
+that must each be positive.
+
+This \(\chi^2\) follows a distribution, known as a \(\chi^2\)
+distribution for (in this case) 1 degree of freedom. It is plotted below
+in Figure~\ref{fig-chi-square-pdf} as a `probability density function'.
+You may have met one of these before, for the normal distribution. The
+way to understand it is that the area under the curve between and two
+values of \(\chi^2\) on the x-axis gives the probability of \(\chi^2\)
+being in that range. In particular, the area under the curve to the
+right of a given value of \(\chi^2\) gives the probability that
+\(\chi^2\) would have that value, or greater. This probability is the
+famous p-value: the probability of gettng data as different from the
+null prediction as ours is, or more different, if the null were true. In
+this case that means the probability of getting a \(\chi^2\) value, as
+big or bigger than the one we got.
+
+\begin{tcolorbox}[enhanced jigsaw, coltitle=black, bottomrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Degrees of freedom - optional}, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, opacityback=0, opacitybacktitle=0.6, bottomtitle=1mm, toprule=.15mm, titlerule=0mm, colframe=quarto-callout-note-color-frame, left=2mm, toptitle=1mm, arc=.35mm, rightrule=.15mm, leftrule=.75mm]
+
+\textbf{tldr}: In Hardy-Weinberg problems such as this, with two alleles
+and three genotypes, there is \textbf{one} degree of freedom.
+
+You see the term `degrees of freedom' a lot in statistics. It refers to
+the number of independent ways that the data can deviate from the null.
+This opaque phrase translates as: the number of free dimensions in the
+observed data minus the number of free parameters fitted under the null.
+
+Let us consider the residual values for each genotype - that is, the
+difference O-E, for each genotype, between the observed and expected
+values.
+
+There are three residuals, one for each genotype - so our `free
+dimension' number is three
+
+However, these residuals must satisfy two constraints:
+
+\begin{itemize}
+\tightlist
+\item
+  They sum to zero, because both sets of counts sum to \emph{N}:
+  \[O_{AA} + O_{Aa} + O_{aa} - (E_{AA} +E_{Aa} +E{aa}) = 0\]
+\item
+  Because, from the observed allele counts, the observed and expected
+  counts of A alleles agree exactly:
+  \[2(O_{AA} − E_{AA} + (O_{Aa} − E_{Aa}) = 0\]
+\end{itemize}
+
+Three residuals with two constraints leaves one free residual, hence 1
+df.
+
+\end{tcolorbox}
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{Hardy-Weinberg/hardy-weinberg_example_files/figure-pdf/fig-chi-square-pdf-1.pdf}
+
+}
+
+\caption{\label{fig-chi-square-pdf}A Chi-square probability density
+function for one degree of freedom. The total area under the curve is
+one and the area under it between any two values of \(\chi^2\) is the
+probability of \(\chi^2\) being in that range. The area shaded blue is
+the area under the curve to the right of the \(\chi^2\) value of 0.25.
+This is the probsbility of getting a \(\chi^2\) value of 0.25 or
+greater, and thus is the probability of getting genotype counts as
+different, or more different, from the Hardy-Weinberg predictions as the
+ones we got}
+
+\end{figure}%
+
+For our data, we find \(\chi^2\) = 0.25. The area under a \(\chi^2\)
+curve for one degree of freedom, to the right of this value of
+\(\chi^2\) is 0.617. We call this value the p-value of the the
+\(\chi^2\) test: the probability of getting a \(\chi^2\) value this big
+or bigger if the null were true. I'll repeat, this is the same thing as
+the probability of getting observed values as far or further from the
+expected values as oours were, if the null (Hardy-Winberg holds) were
+true.
+
+\section{Conclusion}\label{conclusion}
+
+The p-value we get is 0.617. Remember that p is a probability, so can
+only have values in the range 0 to 1. Our p-value is (much) bigger than
+0.05, the commonly used threshold (known as the significance level) for
+deciding whether or not to reject a null hypothesis. If p is less than
+the chosen signficance level, we reject the null. If it isn't we do not
+reject the null. Here, p is much bigger than 0.05 so we emphatically do
+not reject the null. It is very likely that we could have got genotype
+counts as different as ours from the expected values predicted by
+Hardy-Weinberg equilibrium, even if all the assumptions of
+Hardy-Weinberg equlibrium are met.
+
+Thus our observations are consistent with Hardy-Weinberg. We find no
+evidence from the data that the hedgehog population is not in
+Hardy-Weinberg equilibrium for the spine colouration gene. That doesn't
+mean that it definitely \emph{is} in H-W equilibrium. It just means we
+have no evidence from this data that it \emph{isn't}.
+
+In the same way, if we tossed a coin 100 times and got 48 heads and 52
+tails, that would not constitute evidence that the coin is not fair
+(that is, one for which heads and tails are equally likely) despite that
+we didn't get exactly the \emph{expected} results of 50 heads and 50
+tails. If the coin is fair the probability of getting 48 or fewer heads
+and 52 or more tails turns out to be 0.76, so getting the results we got
+is quite likely even if the coin is fair. On the other hand, if we got
+30 heads and 70 tails, the probability of that is very, very small with
+a fair coin, so we would reject the null and decide that the coin is not
+fair.
+
+So, don't imagine that Hardy-Weinberg is not satisfied just because the
+observed countss of the different genotypes are not exactly the same as
+the \emph{expected} values. The question is, by how much do they differ,
+and how likely would that be if Hardy-Weinberg holds. A chi-square
+analysis tells you that.
+
+\section{Doing the chi-square analysis using R -
+optional}\label{doing-the-chi-square-analysis-using-r---optional}
+
+To actually calculate the \(\chi^2\) statistic and p-value in a
+Hardy-Weinberg problem we would now almost always use software. Here is
+one way to do it using R.
+
+For this to work, you will need to have installed
+\href{https://cloud.r-project.org}{R} and
+\href{https://docs.posit.co/ide/user/download.html}{RStudio}. Then, open
+RStudio.
+
+In the console pane (bottom left of the RStudio window) we can type in
+the following code, one line at a time. Don't bother with the comments,
+which are those lines that begin with a \# symbol.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# observed counts}
+\NormalTok{observed }\OtherTok{\textless{}{-}} \FunctionTok{c}\NormalTok{(}\AttributeTok{AA =} \DecValTok{16}\NormalTok{, }\AttributeTok{Aa =}  \DecValTok{23}\NormalTok{, }\AttributeTok{aa =}  \DecValTok{11}\NormalTok{)   }
+\NormalTok{N }\OtherTok{\textless{}{-}} \FunctionTok{sum}\NormalTok{(observed)}
+
+\CommentTok{\# allele frequencies}
+\NormalTok{p }\OtherTok{\textless{}{-}}\NormalTok{ (}\DecValTok{2} \SpecialCharTok{*}\NormalTok{ observed[}\StringTok{"AA"}\NormalTok{] }\SpecialCharTok{+}\NormalTok{ observed[}\StringTok{"Aa"}\NormalTok{]) }\SpecialCharTok{/}\NormalTok{ (}\DecValTok{2} \SpecialCharTok{*}\NormalTok{ N)}
+\NormalTok{q }\OtherTok{\textless{}{-}} \DecValTok{1} \SpecialCharTok{{-}}\NormalTok{ p}
+
+\CommentTok{\# expected counts}
+\NormalTok{expected }\OtherTok{\textless{}{-}}\NormalTok{ N }\SpecialCharTok{*} \FunctionTok{c}\NormalTok{(p}\SpecialCharTok{\^{}}\DecValTok{2}\NormalTok{, }\DecValTok{2} \SpecialCharTok{*}\NormalTok{ p }\SpecialCharTok{*}\NormalTok{ q, q}\SpecialCharTok{\^{}}\DecValTok{2}\NormalTok{)}
+
+\CommentTok{\# calculate chi{-}squared (X2 )statistic}
+\NormalTok{X2 }\OtherTok{\textless{}{-}} \FunctionTok{sum}\NormalTok{((observed }\SpecialCharTok{{-}}\NormalTok{ expected)}\SpecialCharTok{\^{}}\DecValTok{2} \SpecialCharTok{/}\NormalTok{ expected)}
+
+\CommentTok{\# calculate p{-}value}
+\FunctionTok{pchisq}\NormalTok{(X2, }\AttributeTok{df =} \DecValTok{1}\NormalTok{, }\AttributeTok{lower.tail =} \ConstantTok{FALSE}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+[1] 0.617
+\end{verbatim}
+
+\bookmarksetup{startatroot}
+
+\chapter{Hardy-Weinberg example two: Eider
+ducks}\label{hardy-weinberg-example-two-eider-ducks}
+
+We assume here that you have already followed the previous exercise on
+hedgehog spine colouration.
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{Hardy-Weinberg/../figures/eider-ducks-m-f.jpg}
+
+}
+
+\caption{\label{fig-eider-ducks}A male and female Eider. Source: RSPB}
+
+\end{figure}%
+
+An iconic study by Milne and Robertson (Milne and Robertson 1965) used
+starch-gel electrophoresis to show that a population of Scottish Eider
+ducks (\emph{Somateria mollissima}) at Forvie, by the estuary of the
+river Ythan in north-east Scotland, has two codominant alleles of a gene
+that codes for egg-white protein. One variant of the protein migrates
+quickly through the gel used in the electrophoresis and one migrates
+slowly. In the following, we use F to denote the allele that codes for
+the fast protein and S for the one that codes for the slow.
+
+\begin{tcolorbox}[enhanced jigsaw, coltitle=black, bottomrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Eider duck albumen polymorphism}, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, opacityback=0, opacitybacktitle=0.6, bottomtitle=1mm, toprule=.15mm, titlerule=0mm, colframe=quarto-callout-note-color-frame, left=2mm, toptitle=1mm, arc=.35mm, rightrule=.15mm, leftrule=.75mm]
+
+\textbf{Key details about the alleles and associated research}:
+
+\begin{itemize}
+\tightlist
+\item
+  Alleles: The two primary alleles discovered through starch-gel
+  electrophoresis are designated F (fast) and S (slow), referring to
+  their migration speed during the process
+\item
+  Genotypes: The polymorphism results in three phenotypes (genotypes):
+  FF, FS, and SS. The genes are co-dominant so that the phenotype FS is
+  phenotypically distinguishable from the genotype SS.
+\item
+  Population study: The Forvie colony in Scotland was used as a study
+  site, and researchers compared the allele frequencies with eider duck
+  populations from other areas, such as Vlieland (Netherlands). The
+  Vlieland population showed a high frequency of the b-allele
+  (equivalent to one of the above, likely S), suggesting limited genetic
+  mixing between the different eider populations.
+\item
+  Behavioral Link: The research also investigated the potential link
+  between these protein patterns and behavioural aspects, such as
+  habitat preference for nesting sites, though no direct relationship
+  was established in the Vlieland population study.
+\end{itemize}
+
+\end{tcolorbox}
+
+By studying the frequencies of these alleles and comparing the results
+with the expectations under Hardy-Weinberg (HW) equilibrium, they could
+establish whether this population of Eiders met the assumptions of HW -
+large population, random mating, no mutation, no natural selection, no
+gene flow in or out of the population.
+
+They studied 67 individual ducks and found
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2192}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.5616}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2192}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Genotype
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Phenotype
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Observed Count
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+FF & Fast moving ovalbumin variant synthesised & 37 \\
+FS & Fast and slow moving ovalbumin variant synthesised & 24 \\
+SS & Slow moving ovalbumin variant synthesised & 6 \\
+\end{longtable}
+
+\textbf{Is this population of ducks in Hardy-Weinberg equlibrium?} To
+answer that, we need to find out what counts would be \emph{expected}
+under Hardy-Weinberg equilibrium, based on the probabilities that any
+individual would have any one of the three possible genotypes.
+
+\section{Calculation of frequencies of F and S
+alleles.}\label{calculation-of-frequencies-of-f-and-s-alleles.}
+
+Let us use \emph{p} to denote the frequency of the F allele and \emph{q}
+to denote the frequency of the S allele.
+
+\begin{tcolorbox}[enhanced jigsaw, coltitle=black, bottomrule=.15mm, title=\textcolor{quarto-callout-note-color}{\faInfo}\hspace{0.5em}{Frequency}, breakable, colback=white, colbacktitle=quarto-callout-note-color!10!white, opacityback=0, opacitybacktitle=0.6, bottomtitle=1mm, toprule=.15mm, titlerule=0mm, colframe=quarto-callout-note-color-frame, left=2mm, toptitle=1mm, arc=.35mm, rightrule=.15mm, leftrule=.75mm]
+
+In this context, `frequency' means proportion. So, if an allele of a
+gene had a frequency of 0.64 that would mean that 64\% of the alleles of
+that gene were of that type. When there are two alleles of a gene, their
+frequencies are commonly referred to as p and q, with p usually denoting
+the dominant allele, if there is one. The frequencies of all the alleles
+of a gene must add up to one.
+
+\end{tcolorbox}
+
+We know
+
+\[
+\begin{align*}
+p&=\frac{\text{Total number of F alleles}}{\text{Total number of alleles}}\\
+&=\frac{2 FF + FS}{2N}\\
+&=\frac{2\times 37 + 24}{2\times 67}\\
+&=\frac{98}{134}\\
+&=0.7313
+\end{align*}
+\]
+
+We know that \(q = p-1 = 0.2687\), but let's caclulate it here from
+first principles just as we did for p, as a check on our arithmetic:
+
+\[
+\begin{align*}
+q&=\frac{\text{Total number of S alleles}}{\text{Total number of alleles}}\\
+&=\frac{2 SS + FS}{2N}\\
+&=\frac{2\times 6 + 24}{2\times 67}\\
+&=\frac{36}{134}\\
+&=0.2687
+\end{align*}
+\]
+
+Note that \(p + q = 1\), as they must. There are two alleles, so their
+respective proportions must add up to one.
+
+\section{Calculate expected number of each genotype under
+H-W}\label{calculate-expected-number-of-each-genotype-under-h-w}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 12\tabcolsep) * \real{0.1429}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Genotype
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Expected frequency
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Expected count \emph{E}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+FF & \emph{p}\textsuperscript{2} & = 0.7313 x 0.7313 & = 0.5349 &
+\emph{N} x \emph{p}\textsuperscript{2} & = 67 x 0.5349 & = 35.84 \\
+FS & 2 \emph{pq} & = 2 x 0.7313 x 0.2687 & = 0.3930 & \emph{N} x 2
+\emph{pq} & = 67 x 0.3930 & = 26.33 \\
+SS & \emph{q}\textsuperscript{2} & = 0.2687 x 0.2687 & = 0.07218 &
+\emph{N} x \emph{q}\textsuperscript{2} & = 67 x 0.07218 & = 4.84 \\
+\end{longtable}
+
+Note that \(p^2 + 2pq + q^2 = 1\), as must also be the case. There are
+three genotypes, so their respective proportions under HW (or any other
+scenario) must add up to 1.
+
+\section{Compare observed and expected
+numbers}\label{compare-observed-and-expected-numbers}
+
+\begin{longtable}[]{@{}ccc@{}}
+\toprule\noalign{}
+Genotype & Observed count & Expected count \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+FF. & 37 & 35.84 \\
+FS. & 24 & 26.33 \\
+SS. & 6. & 4.84. \\
+\end{longtable}
+
+These look very similar. It looks as though the duck population is in
+Hardy-Weinberg equilibrium. To check, we carry out a Chi-square goodness
+of fit test, with one degree of freedom
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# observed counts}
+\NormalTok{observed }\OtherTok{\textless{}{-}} \FunctionTok{c}\NormalTok{(}\AttributeTok{AA =} \DecValTok{37}\NormalTok{, }\AttributeTok{Aa =}  \DecValTok{24}\NormalTok{, }\AttributeTok{aa =}  \DecValTok{6}\NormalTok{)   }
+\NormalTok{N }\OtherTok{\textless{}{-}} \FunctionTok{sum}\NormalTok{(observed)}
+
+\CommentTok{\# allele frequencies}
+\NormalTok{p }\OtherTok{\textless{}{-}}\NormalTok{ (}\DecValTok{2} \SpecialCharTok{*}\NormalTok{ observed[}\StringTok{"AA"}\NormalTok{] }\SpecialCharTok{+}\NormalTok{ observed[}\StringTok{"Aa"}\NormalTok{]) }\SpecialCharTok{/}\NormalTok{ (}\DecValTok{2} \SpecialCharTok{*}\NormalTok{ N)}
+\NormalTok{q }\OtherTok{\textless{}{-}} \DecValTok{1} \SpecialCharTok{{-}}\NormalTok{ p}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+Allele Frequencies:
+\end{verbatim}
+
+\begin{verbatim}
+p (F allele) = 0.7313
+\end{verbatim}
+
+\begin{verbatim}
+q (S allele) = 0.2687
+\end{verbatim}
+
+\begin{verbatim}
+p + q = 1.0000
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Expected genotype frequencies under HW}
+\NormalTok{expected\_frequencies }\OtherTok{\textless{}{-}} \FunctionTok{c}\NormalTok{(p}\SpecialCharTok{\^{}}\DecValTok{2}\NormalTok{, }\DecValTok{2} \SpecialCharTok{*}\NormalTok{ p }\SpecialCharTok{*}\NormalTok{ q, q}\SpecialCharTok{\^{}}\DecValTok{2}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+Expected genotype Frequencies:
+\end{verbatim}
+
+\begin{verbatim}
+p^2 (FF genotype) = 0.5349
+\end{verbatim}
+
+\begin{verbatim}
+2pq (FS genotype) = 0.3930
+\end{verbatim}
+
+\begin{verbatim}
+q^2 (SS genotype) = 0.0722
+\end{verbatim}
+
+\begin{verbatim}
+p^2 + 2pq + q^2 = 1.0000
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# expected counts}
+\NormalTok{expected }\OtherTok{\textless{}{-}}\NormalTok{ N }\SpecialCharTok{*} \FunctionTok{c}\NormalTok{(p}\SpecialCharTok{\^{}}\DecValTok{2}\NormalTok{, }\DecValTok{2} \SpecialCharTok{*}\NormalTok{ p }\SpecialCharTok{*}\NormalTok{ q, q}\SpecialCharTok{\^{}}\DecValTok{2}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+Observed counts: 
+\end{verbatim}
+
+\begin{verbatim}
+37 24 6
+\end{verbatim}
+
+\begin{verbatim}
+Expected counts: 
+\end{verbatim}
+
+\begin{verbatim}
+35.84 26.33 4.84
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# calculate chi{-}squared (X2 )statistic}
+\NormalTok{X2 }\OtherTok{\textless{}{-}} \FunctionTok{sum}\NormalTok{((observed }\SpecialCharTok{{-}}\NormalTok{ expected)}\SpecialCharTok{\^{}}\DecValTok{2} \SpecialCharTok{/}\NormalTok{ expected)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+χ² statistic: 0.5240
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# calculate p{-}value}
+\NormalTok{p\_value }\OtherTok{\textless{}{-}} \FunctionTok{pchisq}\NormalTok{(X2, }\AttributeTok{df =} \DecValTok{1}\NormalTok{, }\AttributeTok{lower.tail =} \ConstantTok{FALSE}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+p-value: 0.4691
+\end{verbatim}
+
+Figure~\ref{fig-chi-square-pdf-eider} shows what this results looks
+like:
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{Hardy-Weinberg/hardy-weinberg-chisq-eider-duck_files/figure-pdf/fig-chi-square-pdf-eider-1.pdf}
+
+}
+
+\caption{\label{fig-chi-square-pdf-eider}A Chi-square probability
+density function for one degree of freedom. The total area under the
+curve is one and the area under it between any two values of \(\chi^2\)
+is the probability of \(\chi^2\) being in that range. The area shaded
+blue is the area under the curve to the right of the \(\chi^2\) value of
+0.524. This is the probsbility of getting a \(\chi^2\) value of 0.524 or
+greater, and thus is the probability of getting genotype numbers as
+different, or more different, from the Hardy-Weinberg predictions as the
+ones we got}
+
+\end{figure}%
+
+\section{Conclusion}\label{conclusion-1}
+
+The Chi-square goodness of fit test gives a p-value of 0.469. This is
+much greater than 0.05, so we do not reject the null hypothesis, which
+is that the duck population is in Hardy-Weinberg equilibrium. We would
+normally expect this for any large outbreeding population. if mutation
+or natural selection are occurring (they must be, at some pace or other)
+then their effects must be small.
+
+\bookmarksetup{startatroot}
+
+\chapter{Simple Climate Model}\label{simple-climate-model}
+
+For this chapter you may find it useful to have
+\href{https://github.com/mbh038/climate_change/archive/refs/heads/main.zip}{this
+RStudio project folder} if you wish to follow along and try out the
+exercises at the end.
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{library}\NormalTok{(tidyverse)}
+\FunctionTok{library}\NormalTok{(here)}
+\FunctionTok{library}\NormalTok{(}\FunctionTok{cowplot}\NormalTok{())}
+\end{Highlighting}
+\end{Shaded}
+
+\subsection{A brief review of
+radiation}\label{a-brief-review-of-radiation}
+
+All bodies emit radiation across the electromagnetic spectrum. The
+wavelength of peak intensity is determined by the temperature of the
+body, as is the total amount of radiation emitted. In fact, the
+\textbf{Stefan-Boltzmann law} tells us that if a body has a temperature
+\(T_e\) then
+
+\[
+\text{total radiation emitted per square metre of surface} = \sigma T_e^4
+\] where \(T_e\) is known as the emission temperature and \(\sigma\) =
+5.67 x 10\textsuperscript{-8}
+Wm\textsuperscript{-2}K\textsuperscript{-4} is the Stefan-Boltzmann
+constant
+
+\begin{itemize}
+\tightlist
+\item
+  Hotter things emit more radiation
+\item
+  The wavelength of peak intensity is lower for hotter things.
+\end{itemize}
+
+From this we can work out the emission temperature of the earth \(T_e\).
+
+\textbf{Emission Temperature of the Earth}
+
+The basic idea is that Earth is in energy balance --- the power it
+absorbs from the Sun equals the power it radiates back to space
+(averaged over time).
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+Incoming solar power absorbed:
+
+The Sun hits a circular cross-section of Earth (area = \(\pi R^2\)),
+delivering \(S\) watts per square metre. But Earth reflects some of that
+--- the fraction reflected is the albedo α. So the power absorbed is:
+
+\[
+S \times \pi R² \times (1 − \alpha)
+\]
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+Outgoing thermal radiation:
+
+Earth radiates from its entire surface (area = \(4\pi R^2\)) as a
+blackbody, following the \textbf{Stefan-Boltzmann law}:
+
+\[
+σT_e⁴ \times 4πR²
+\]
+
+The \(\sigma T_e^4\) part is just the power radiated per square metre by
+a blackbody at temperature \(T_e\) --- this is the Stefan-Boltzmann law,
+where \(\sigma \approx 5.67 × 10^{-8}\) W/m²/K⁴ is the Stefan-Boltzmann
+constant.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+Setting them equal:
+
+\[
+S × πR² × (1 − α) = σT_e⁴ × 4πR²
+\]
+
+The πR² cancels from both sides, giving:
+
+\[
+S(1 − α) = 4σT_e⁴
+\]
+
+Rearranging for T\_e:
+
+\[
+T_e = \left[\frac{ S(1 − α) }{ 4σ }\right]^{1/4}
+\] The factor of \textbf{4} comes from the geometry --- Earth intercepts
+sunlight as a disc but radiates as a sphere, and a sphere has 4× the
+area of its circular cross-section. It's essentially averaging the
+incoming solar intensity over the whole surface.
+
+Putting in numbers, we can find \(T_e\). \(S\), the solar intensity at
+the top of the Earth's atmosphere is 1364 W m\^{}2, \(\sigma\) is the
+Stefan-Boltzmann constant defined above and \(\alpha\), the average
+albedo of the whole Earth system as seen from space is about 0.3. Hence
+
+\$\$ \begin{align}
+T_e &= \left[\frac{ S(1 − α) }{ 4σ }\right]^{1/4}\\
+&=\left[\frac{ 1364\times(1 − 0.3) }{ 4 \times 5.67\times 10^{-8} }\right]^{1/4}\\
+&=255 \text{K}
+
+\end{align} \$\$ We note in passing here that the actual average surface
+temperature of the Earth is somewhat higher than this, at about 288 K.
+
+\textbf{Solar Radiation}
+
+\includegraphics[width=5.21in,height=\textheight,keepaspectratio]{figures/solar_emission_spectrum.png}
+
+\begin{itemize}
+\tightlist
+\item
+  The spectrum peaks in the visible range
+\item
+  Most energy is at these wavelengths.
+\item
+  It is no coincidence that our eyes are sensitive to this range of
+  wavelengths!
+\item
+  Longer wavelengths are called ``infrared'', shorter wavelengths are
+  called ``ultraviolet''.
+\end{itemize}
+
+The shape of the spectrum is a fundamental characteristic of radiative
+emissions (think about the colour of burning coals in a fire -- cooler =
+red, hotter = white)
+
+Theory and experiments tell us that both the total flux of emitted
+radiation, and the wavelength of maximum emission, depend only on the
+temperature of the source.
+
+The theoretical spectrum was worked out by Max Planck around the
+beginning of the 20th century,and is therefore known as the ``Planck''
+spectrum (or simply the black body spectrum).
+
+**Effect on spectrum of change of temperature
+
+\includegraphics[width=5.21in,height=\textheight,keepaspectratio]{figures/spectrum_vs_T.png}
+
+Going from cool to warm:
+
+\begin{itemize}
+\tightlist
+\item
+  the total emission increases - hotter things shine more brightly
+\item
+  maximum emission occurs at shorter wavelengths.
+\item
+  The integral of these curves over all wavelengths gives us our
+  familiar \(\sigma T^4\)
+\end{itemize}
+
+Mathematically it turns out that
+
+\[
+λ_{max} T = \text{constant}
+\]
+
+(known as Wien's displacement law).
+
+By fitting the observed solar emission to a blackbody curve, we can
+deduce that the emission temperature of the sun is about 6000 K.
+
+Knowing this, and knowing that the solar spectrum peaks at 0.6
+micrometers, we can calculate the wavelength of maximum terrestrial
+radiation as
+
+\[
+λ_{max}^{Earth} = 0.6 ~ \mu m \frac{6000}{255} = 14 ~ \mu m
+\]
+
+This is in the far-infrared part of the spectrum.
+
+\subsection{Global Energy Budget}\label{global-energy-budget}
+
+\includegraphics[width=5.5in,height=\textheight,keepaspectratio]{figures/global_energy_budget.png}
+
+\subsection{Outgoing longwave radiation
+(OLR)}\label{outgoing-longwave-radiation-olr}
+
+\[ \text{OLR} = \tau\sigma T_s^4 \]
+
+Where \(T_s\) is the globally averaged surface temperature = 288 K,
+\(\sigma\) is the Stefan-Boltzmann constant = 5.67 x
+10\textsuperscript{-8} Wm\textsuperscript{-2}K\textsuperscript{-4}.
+
+Given that OLR = 239 Wm\textsuperscript{-2} we find that \(\tau\), the
+transmissivity of the atmosphere to long wave radiation, is about 0.61:
+
+\[\tau \approx 0.61\]
+
+\subsection{A one layer atmosphere}\label{a-one-layer-atmosphere}
+
+\includegraphics[width=3.19in,height=\textheight,keepaspectratio]{figures/1layer_atm_sketch.png}
+
+\subsubsection{Assumptons:}\label{assumptons}
+
+\begin{itemize}
+\tightlist
+\item
+  The atmosphere is a single layer of air at temperature \(T_a\)
+\item
+  The atmosphere is completely transparent to shortwave solar radiation.
+\item
+  The surface absorbs shortwave radiation \((1-\alpha)Q\) where
+  \(\alpha\) iis the surface albedo.
+\item
+  The atmosphere is completely opaque to infrared radiation
+\item
+  Both surface and atmosphere emit radiation as blackbodies
+  (\(\sigma T_s^4, \sigma T_a^4\))
+\item
+  The atmosphere radiates equally up and down (\(\sigma T_a^4\))
+\item
+  There are no other heat transfer mechanisms
+\end{itemize}
+
+\subsubsection{Energy balance for the
+surface}\label{energy-balance-for-the-surface}
+
+\[
+\begin{split}
+\begin{align*}
+\text{energy in} &= \text{energy out} \\
+(1-\alpha) Q + \sigma T_a^4 &= \sigma T_s^4 \\
+\end{align*}
+\end{split}
+\]
+
+The presence of the atmosphere above means there is an additional source
+term: downwelling infrared radiation from the atmosphere.
+
+We call this the \textbf{back radiation}.
+
+\subsubsection{Energy Balance for the
+atmosphere}\label{energy-balance-for-the-atmosphere}
+
+\[
+\begin{split}
+\begin{align}
+\text{energy in} &= \text{energy out} \\
+\sigma T_s^4 &= A\uparrow + A\downarrow = 2 \sigma T_a^4 \\
+\end{align}
+\end{split}
+\] which means that
+
+\[
+T_s = 2^\frac{1}{4} T_a \approx 1.2 T_a
+\]
+
+and
+
+\[
+T_a^4 = \frac{1}{2}T_s^4
+\]
+
+So we have just determined that, in order to have a purely radiative
+equilibrium, we must have \(T_s > T_a\)
+
+\emph{The surface must be warmer than the atmosphere.}
+
+\subsubsection{Solve for the radiative equilibrium surface
+temperature}\label{solve-for-the-radiative-equilibrium-surface-temperature}
+
+Now we can eliminate the term involving \(T_a\) from the surface
+equation to find
+
+\[
+\frac{1}{2} \sigma T_s^4 = (1-\alpha) Q
+\]
+
+and use the definition of the emission temperature \(T_e\) to write
+
+\[
+(1-\alpha) Q = \sigma T_e^4
+\]
+
+In fact, in this model, \(T_e\) is identical to the atmospheric
+temperature \(T_a\) , since all the OLR originates from this layer.
+
+Solve for the surface temperature:
+
+\[
+T_s = 2^\frac{1}{4} T_e
+\]
+
+Putting in observed numbers (that the OLR = 239 Wm\textsuperscript{-2},
+from which we deduce that \(T_e\) = 255 K) gives a surface temperature
+of
+
+\[
+T_s = 303\text{K}
+\]
+
+This model is one small step closer to reality: surface is warmer than
+atmosphere, emissions to space generated in the atmosphere, atmosphere
+heated from below and helping to keep surface warm.
+
+\subsubsection{Why does this model overpredict the surface
+temperature}\label{why-does-this-model-overpredict-the-surface-temperature}
+
+Our model now overpredicts the surface temperature by about 15ºC (303 K
+versus the observed 288 K).
+
+Ideas about why?
+
+Basically we just need to read our \textbf{list of assumptions} above
+and realize that none of them are very good approximations:
+
+\begin{itemize}
+\tightlist
+\item
+  The atmosphere absorbs some solar radiation.
+\item
+  The atmosphere is NOT a perfect absorber of longwave radiation
+\item
+  Absorption and emission varies strongly with wavelength (atmosphere
+  does not behave like a blackbody).
+\item
+  Emissions are not determined by a single temperature \(T_a\) but by
+  the detailed vertical profile of air temperature.
+\item
+  Energy is redistributed in the vertical by a variety of dynamical
+  transport mechanisms (e.g.~convection and boundary layer turbulence).
+\end{itemize}
+
+\subsection{The two-layer grey gas
+model}\label{the-two-layer-grey-gas-model}
+
+Let's generalize the above model just a little bit to build a slighly
+more realistic model of longwave radiative transfer.
+
+We will address two shortcomings of our single-layer model:
+
+\begin{itemize}
+\tightlist
+\item
+  No vertical structure
+\item
+  100\% longwave opacity
+\end{itemize}
+
+Relaxing these two assumptions gives us what turns out to be a very
+useful prototype model for \textbf{understanding how the greenhouse
+effect works}
+
+\subsubsection{Assumptions}\label{assumptions}
+
+\begin{itemize}
+\tightlist
+\item
+  The atmosphere is \textbf{transparent to shortwave radiation} (still)
+\item
+  Divide the atmosphere up into \textbf{two layers of equal mass} (the
+  dividing line for this turns out to be at 500 hPa pressure level)
+\item
+  \textbf{Each layer absorbs only a fraction} \(\epsilon\) of whatever
+  longwave radiation is incident upon it.
+\item
+  We will call the fraction the \textbf{absorptivity} of the layer.
+\item
+  Assume \(\epsilon\) is the same in each layer
+\end{itemize}
+
+This is called the \textbf{grey gas} model, where \textbf{grey} here
+means the emission and absorption have \textbf{no spectral dependence}
+(same at every wavelength).
+
+We can think of this model informally as a ``leaky greenhouse''.
+
+Note that the assumption that \(\epsilon\) is the same in each layer is
+appropriate if the absorption is actually carried out by a gas that is
+well-mixed in the atmosphere.
+
+Out of our two most important absorbers:
+
+\begin{itemize}
+\tightlist
+\item
+  CO\textsubscript{2} is well mixed
+\item
+  H\textsubscript{2}O is not (mostly confined to lower troposphere due
+  to strong temperature dependence of the saturation vapor pressure).
+\end{itemize}
+
+But we will ignore this aspect of reality for now..
+
+\subsubsection{Kirchoff's Law}\label{kirchoffs-law}
+
+In order to build our model, we need to introduce one additional piece
+of physics known as Kirchoff's Law:
+
+\[
+\text{absorptivity} = \text{emissivity}
+\]
+
+So \textbf{if a layer of atmosphere at temperature} \(\textbf{T}\)
+\textbf{absorbs a fraction} \(\epsilon\) of incident longwave radiation,
+it must emit
+
+\[
+\epsilon\sigma T^4
+\]
+
+both up and down.
+
+\subsubsection{A sketch of the radiative fluxes in the 2-layer
+atmosphere}\label{a-sketch-of-the-radiative-fluxes-in-the-2-layer-atmosphere}
+
+\includegraphics[width=4.24in,height=\textheight,keepaspectratio]{figures/2layer_atm_sketch.png}
+
+\begin{itemize}
+\tightlist
+\item
+  Surface temperature is \(T_s\)
+\item
+  Atm. temperatures are \(T_0, T_1\), where \(T_0\) is closest to the
+  surface.
+\item
+  Absorptivity of atm layers is \(\epsilon\)
+\item
+  Surface emission is \(\sigma T_s^4\)
+\item
+  Atm emission is \(\epsilon \sigma T_0^4, \epsilon \sigma T_1^4\) (up
+  and down)
+\item
+  Absorptivity = emissivity for atmospheric layers
+\item
+  a fraction \((1-\epsilon)\) of the longwave beam is transmitted
+  through each layer
+\end{itemize}
+
+\subsubsection{Tracing the upwelling beam of longwave
+radiation}\label{tracing-the-upwelling-beam-of-longwave-radiation}
+
+Let's think about the upwelling beam of longwave radiation, which we
+denote \(U\)
+
+\subsubsection{Surface to layer 0}\label{surface-to-layer-0}
+
+We start at the surface. The upward flux \textbf{from the surface to
+layer 0} is
+
+\[
+U_0 = \sigma T_s^4
+\]
+
+(just the emission from the suface).
+
+\subsubsection{Layer 0 to Layer 1}\label{layer-0-to-layer-1}
+
+Now \textbf{following this beam upward}, we first recognize that a
+fraction \(\epsilon\) of this beam is \textbf{absorbed} in layer 0.
+
+The upward flux from layer 0 to layer 1 consists of the sum of two
+parts:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  The \textbf{transmitted part} of whatever is incident from below (i.e.
+  the part that is \textbf{not absorbed})
+\item
+  \textbf{New upward emissions} from layer 0
+\end{enumerate}
+
+We can write this upward flux from layer 0 to layer 1 as:
+
+\[
+U_1 = (1-\epsilon) \sigma T_s^4 + \epsilon \sigma T_0^4
+\]
+
+\subsubsection{Beyond Layer 1}\label{beyond-layer-1}
+
+Continuing to follow the same beam, we follow the same logic! A fraction
+\(\epsilon\) of \(U_1\) is absorbed in layer 1, and therefore the
+transmitted part is \((1-\epsilon)U_1\).
+
+Including new emissions from layer 1, the upwelling flux above layer 1
+is
+
+\[
+U_2 = (1-\epsilon) U_1 + \epsilon \sigma T_1^4
+\]
+
+\subsubsection{Outgoing Longwave
+Radiation}\label{outgoing-longwave-radiation}
+
+Since there is \textbf{no more atmosphere above layer 1}, this upwelling
+beam is our OLR for this model:
+
+\[
+\text{OLR} = U_2 = (1-\epsilon) U_1 + \epsilon \sigma T_1^4
+\]
+
+which, plugging in the above expression for \(U_1\) works out to
+
+\[
+\text{OLR} = (1-\epsilon)^2 \sigma T_s^4 + \epsilon(1-\epsilon)\sigma T_0^4 + \epsilon \sigma T_1^4
+\] Here the three terms represent \textbf{contributions to the total
+OLR} that \textbf{originate from each of the three levels}.
+
+\subsubsection{Limits of large and small
+absorptivity/emissivity}\label{limits-of-large-and-small-absorptivityemissivity}
+
+Think about the following two questions:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  What happens to this expression if \(\epsilon = 1\)? What does this
+  represent physically?\\
+\item
+  What about if \(\epsilon = 0\)?
+\end{enumerate}
+
+By allowing the atmosphere to partially absorb emissions from other
+levels, we now see that the Outgoing Longwave Radiation to space
+includes \textbf{emissions from every level} - and therefore is
+\textbf{affected by temperature at every level}!
+
+\subsection{Tuning the grey gas model to
+observations}\label{tuning-the-grey-gas-model-to-observations}
+
+In building our new model we have introduced exactly \textbf{one
+parameter}, the absorptivity \(\epsilon\) We need to choose a value for
+\(\epsilon\)
+
+We will tune our model so that it \textbf{reproduces the observed global
+mean OLR} given \textbf{observed global mean temperatures}
+
+.
+
+\subsubsection{Global Mean Air Temperature
+Observations.}\label{global-mean-air-temperature-observations.}
+
+To get appropriate temperatures for \(T_s\), \(T_0\), amd \(T_1\) we use
+data from NOAA that we present here a global, annual mean lapse rate
+plot from NCEP Reanalysis data. This type of plot, where temperature (in
+ce;sius) is plotted along the horizontal axis) and pressure in hPa is
+plotted along the vertical axis) is often called a \textbf{skew-T plot}.
+
+\includegraphics[width=3in,height=\textheight,keepaspectratio]{figures/atm_skew_T_plot.png}
+
+From. this we see that the surface temperature (at P = 1000 hPa) is
+about 288 K:
+
+\[
+T_s=288K
+\]
+
+and can make reasonable estimates for \(T_0\) and \(T_1\):
+
+\[
+T_0 = 275K
+\]
+
+This is the average temperature for the layer between 1000 and 500 hPa.
+
+and
+
+\[
+T_1 = 230 K
+\]
+
+This is average temperature for the layer between 500 and0 hPa.
+
+\subsubsection{OLR}\label{olr}
+
+From measurement, it is found that
+
+\[
+OLR = 238.5 \ \text{Wm}^{-2}
+\]
+
+\subsubsection{\texorpdfstring{Solving for
+\(\epsilon\)}{Solving for \textbackslash epsilon}}\label{solving-for-epsilon}
+
+The OLR formula for the leaky greenhouse that we derived above is
+
+\[
+\text{OLR} = (1-\epsilon)^2 \sigma T_s^4 + \epsilon(1-\epsilon)\sigma T_0^4 + \epsilon \sigma T_1^4
+\]
+
+\subsubsection{Solve this equation
+graphically}\label{solve-this-equation-graphically}
+
+We need to do the following:
+
+\textbf{Write an R function that implements this formula} The function
+should accept four input parameters: * The three temperatures \(T_s\),
+\(T_0\), and \(T_1\) * The emissivity \(\epsilon\)
+
+Using this function, \textbf{make a graph of OLR vs} \(\epsilon\) for
+the observed temperature values
+\(T_s = 288\text{ K}, T_0 = 275\text{ K}\) and \(T_1 = 230\text{ K}\)
+
+For the graph, \(\epsilon\) should range between 0 and 1.
+
+From your graph, find the approximate value of \(\epsilon\) that gives
+\(OLR = 238.5\)
+
+The function:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{OLR}\OtherTok{\textless{}{-}}\ControlFlowTok{function}\NormalTok{(epsilon, Ts, T0, T1)\{}
+\NormalTok{  sigma }\OtherTok{\textless{}{-}} \FloatTok{5.67e{-}8}
+\NormalTok{  OLR }\OtherTok{\textless{}{-}}\NormalTok{ (}\DecValTok{1}\SpecialCharTok{{-}}\NormalTok{epsilon)}\SpecialCharTok{\^{}}\DecValTok{2} \SpecialCharTok{*}\NormalTok{ sigma }\SpecialCharTok{*}\NormalTok{ Ts}\SpecialCharTok{\^{}}\DecValTok{4} \SpecialCharTok{+}\NormalTok{ epsilon }\SpecialCharTok{*}\NormalTok{ (}\DecValTok{1}\SpecialCharTok{{-}}\NormalTok{epsilon) }\SpecialCharTok{*}\NormalTok{ sigma }\SpecialCharTok{*}\NormalTok{ T0}\SpecialCharTok{\^{}}\DecValTok{4} \SpecialCharTok{+}\NormalTok{ epsilon }\SpecialCharTok{*}\NormalTok{ sigma }\SpecialCharTok{*}\NormalTok{ T1}\SpecialCharTok{\^{}}\DecValTok{4}
+  \FunctionTok{return}\NormalTok{(OLR)}
+\NormalTok{\}}
+\end{Highlighting}
+\end{Shaded}
+
+Set the values and create a data frame of OLRs vs epsilon in the range
+epsilon from 0 to 1
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{Ts }\OtherTok{\textless{}{-}} \DecValTok{288}
+\NormalTok{T0 }\OtherTok{\textless{}{-}} \DecValTok{275}
+\NormalTok{T1 }\OtherTok{\textless{}{-}} \DecValTok{230}
+\NormalTok{epsilons }\OtherTok{\textless{}{-}} \FunctionTok{seq}\NormalTok{(}\DecValTok{0}\NormalTok{,}\DecValTok{1}\NormalTok{,}\FloatTok{0.01}\NormalTok{) }\CommentTok{\# generates a vector 0.00, 0.01, 0.02,....0.99, 1.00}
+\NormalTok{OLRs }\OtherTok{\textless{}{-}} \FunctionTok{OLR}\NormalTok{(epsilons, Ts, T0, T1) }\CommentTok{\# for each value in epsilons, calculates the OLR}
+\NormalTok{df }\OtherTok{\textless{}{-}} \FunctionTok{tibble}\NormalTok{(}\AttributeTok{epsilon =}\NormalTok{ epsilons, }\AttributeTok{OLR =}\NormalTok{ OLRs) }\CommentTok{\# combine to a data frame (ggplot needs data frames as input)}
+\end{Highlighting}
+\end{Shaded}
+
+Plot these data:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{df }\SpecialCharTok{|\textgreater{}}
+  \FunctionTok{ggplot}\NormalTok{(}\FunctionTok{aes}\NormalTok{(}\AttributeTok{x =}\NormalTok{ epsilon, }\AttributeTok{y =}\NormalTok{ OLR)) }\SpecialCharTok{+}
+  \FunctionTok{geom\_line}\NormalTok{() }\SpecialCharTok{+}
+  \FunctionTok{labs}\NormalTok{(}\AttributeTok{x =} \FunctionTok{bquote}\NormalTok{(}\StringTok{"Absorptivity"}\SpecialCharTok{\textasciitilde{}}\NormalTok{epsilon),}
+       \AttributeTok{y =} \StringTok{"OLR"}\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{scale\_x\_continuous}\NormalTok{(}\AttributeTok{limits=}\FunctionTok{c}\NormalTok{(}\DecValTok{0}\NormalTok{,}\DecValTok{1}\NormalTok{), }\AttributeTok{breaks=}\FunctionTok{seq}\NormalTok{(}\DecValTok{0}\NormalTok{,}\DecValTok{1}\NormalTok{,}\FloatTok{0.1}\NormalTok{)) }\SpecialCharTok{+}
+  \FunctionTok{scale\_y\_continuous}\NormalTok{(}\AttributeTok{limits=}\FunctionTok{c}\NormalTok{(}\DecValTok{150}\NormalTok{,}\DecValTok{400}\NormalTok{), }\AttributeTok{breaks=}\FunctionTok{seq}\NormalTok{(}\DecValTok{160}\NormalTok{,}\DecValTok{400}\NormalTok{,}\DecValTok{20}\NormalTok{)) }\SpecialCharTok{+}
+  \FunctionTok{geom\_segment}\NormalTok{(}\AttributeTok{x=}\SpecialCharTok{{-}}\FloatTok{0.1}\NormalTok{,}\AttributeTok{y=}\FloatTok{238.5}\NormalTok{,}\AttributeTok{xend=}\FloatTok{0.586}\NormalTok{,}\AttributeTok{yend=}\FloatTok{238.5}\NormalTok{,}\AttributeTok{linetype=}\StringTok{"dashed"}\NormalTok{,}\AttributeTok{linewidth=}\FloatTok{0.1}\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{geom\_segment}\NormalTok{(}\AttributeTok{x=}\FloatTok{0.586}\NormalTok{,}\AttributeTok{y=}\DecValTok{140}\NormalTok{,}\AttributeTok{xend=}\FloatTok{0.586}\NormalTok{,}\AttributeTok{yend=}\FloatTok{238.5}\NormalTok{,}\AttributeTok{linetype=}\StringTok{"dashed"}\NormalTok{,}\AttributeTok{linewidth=}\FloatTok{0.1}\NormalTok{) }\SpecialCharTok{+}
+  \FunctionTok{theme\_cowplot}\NormalTok{()}
+\end{Highlighting}
+\end{Shaded}
+
+\pandocbounded{\includegraphics[keepaspectratio]{simple_climate_model_files/figure-pdf/unnamed-chunk-10-1.pdf}}
+
+From which we could, with some work, determine that
+\(\epsilon \approx 0.586\)
+
+This is the absorptivity that guarantees that our model reproduces the
+observed OLR given the observed temperatures.
+
+\bookmarksetup{startatroot}
+
+\chapter{Grizzly bear PVA example}\label{grizzly-bear-pva-example}
+
+From a lecture by Kevin Shoemaker
+
+\section{PVA for Yellowstone grizzly
+bears}\label{pva-for-yellowstone-grizzly-bears}
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{figures/grizzly1.jpg}
+
+}
+
+\caption{\label{fig-grizzly1}}
+
+\end{figure}%
+
+Our goal is to better understand the future of the grizzly bear
+population in Yellowstone park, and the processes that may regulate this
+population!
+
+Let's walk through the basic steps in building and running a PVA model:
+
+\subsubsection{Step 1: life history
+diagram}\label{step-1-life-history-diagram}
+
+Based on the literature that we have read, we determine that there are
+four main stages in the grizzly bear life history: cub, yearling,
+subadult and adult! The adult stage is the only one that is
+reproductive!
+
+Therefore, our conceptual life history diagram looks something like
+this!
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{figures/IM16.jpg}
+
+}
+
+\caption{\label{fig-life-history}}
+
+\end{figure}%
+
+You can clone the base grizzly bear model
+\href{https://insightmaker.com/insight/3cyvDTKAvL24DSvdyQSidb}{here}.
+This model has not yet been parameterized!
+
+\subsubsection{Step 2: parameterize!}\label{step-2-parameterize}
+
+Let's use this table to parameterize the population vital rates in our
+model!
+
+This table actually has \emph{two alternative parameterizations}, one
+representing the period from 1983 to 2001, and the other representing
+the period from 2002-2011.
+
+Remember that we are not paying any attention to males!
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{figures/grizzly_table1.jpg}
+
+}
+
+\caption{\label{fig-table1}}
+
+\end{figure}%
+
+The table is from \href{YellowstoneScience-BearIssue.pdf}{this
+scientific report}
+(\href{https://www.nps.gov/yell/learn/upload/YellowstoneScience-BearIssue.pdf}{alternative
+link})
+
+What about population size? For any simulation we always need to
+initialize abundance!
+
+From \href{figures/schwarz_grizzly1.pdf}{Schwartz et al 2006} we know
+that:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Adult females represent approximately a quarter (25\%) of the
+  (female0.553) population.
+\item
+  Total abundance of adult females in the greater Yellowstone park area
+  was approximately 5 in 1983 and approximately 30 in 2002
+\end{enumerate}
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{figures/grizzly_table2.jpg}
+
+}
+
+\caption{\label{fig-table2}}
+
+\end{figure}%
+
+Let's use the initial (1983) abundances (all female!) to initialize our
+model:
+
+\emph{Cubs:} 5\\
+\emph{Yearlings:} 5\\
+\emph{Subadults:} 5\\
+\emph{Adults:} 5
+
+Take a moment to parameterize the model!
+
+\subsubsection{Step 3: Spatial
+structure}\label{step-3-spatial-structure}
+
+We are ignoring spatial structure for this PVA!
+
+\subsubsection{Step 4: Simulate!}\label{step-4-simulate}
+
+Okay, let's run the model!
+
+Again, you can clone the base grizzly bear model
+\href{https://insightmaker.com/insight/3cyvDTKAvL24DSvdyQSidb}{here} if
+you haven't already.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  Try running the model with the parameterization we discussed above.
+  What do you notice? Is the population growing?
+\end{enumerate}
+
+\emph{REALITY CHECK}:
+
+\textbf{Q}: Given that the population of adult females is known to have
+increased to around 30 individuals by the year 2002, is this model
+realistic??
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{1}
+\tightlist
+\item
+  What if we configure the model to run for 100 years? What happens now?
+\end{enumerate}
+
+\textbf{Q}: \emph{NOW} do you think this is biologically realistic? Why
+or why not?
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{2}
+\tightlist
+\item
+  Let's change the parameterization to reflect the vital rates observed
+  for the period 2002 to 2011 in the table:
+\end{enumerate}
+
+\begin{figure}
+
+\centering{
+
+\includegraphics[width=0.8\linewidth,height=\textheight,keepaspectratio]{figures/grizzly_table1.jpg}
+
+}
+
+\caption{\label{fig-table1-again}}
+
+\end{figure}%
+
+In 2002 the population was more like 30 females- so let's use the
+following parameterization!
+
+\emph{Cubs:} 30\\
+\emph{Yearlings:} 30\\
+\emph{Subadults:} 30\\
+\emph{Adults:} 30
+
+\textbf{Q}: What do you notice about this model? Is it still growing?
+What about the overall \emph{rate of growth} of the population?
+
+\textbf{Q}: Which vital rates changed the most from 1983 to 2002?
+
+\textbf{Q}: Can you think of any reason for this change?
+
+\paragraph{Density-dependence}\label{density-dependence}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\setcounter{enumi}{3}
+\tightlist
+\item
+  Let's implement a new process into our model-
+  \textbf{density-dependence}!
+\end{enumerate}
+
+We know that when the adult (female) population size was around 5,
+yearling survival was around 82\%
+
+We also know that when the adult (female) population size was around 30,
+yearling survival dropped to around 54\%
+
+Can you calculate a \textbf{linear relationship} between population size
+and yearling survival? When abundance increased by 25, yearling survival
+decreased by a little more than 25\% (28\% to be exact).
+
+\textbf{SLOPE}: For each additional individual in the adult population,
+yearling survival decreased by 1.12.
+
+\textbf{INTERCEPT}: When there were 5 adults, yearling survival was
+81.7\%. If there were 0 individuals in the adult population, yearling
+survival would be \(81.7 + 1.12\cdot 5\), which is 87.6\%.
+
+To convert back to a fraction, we divide this linear model by 100!
+
+So the linear formula for computing yearling survival as a function of
+adult female abundance should be:
+
+\(Surv_{yearling} = \frac{\left (  87.6 - 1.12*N_{female} \right )}{100}\)
+
+Let's implement this \emph{density-dependent process} in Insightmaker!
+
+\begin{itemize}
+\tightlist
+\item
+  Create a {[}Link{]} between female abundance and yearling survival.
+\item
+  Open the \emph{equation editor} for yearling survival, and input the
+  linear equation above!
+\end{itemize}
+
+Run the model! What do you notice?
+
+\textbf{Q}: What is the \textbf{carrying capacity} of this population?
+NOTE: you may need to run the model for longer than 100 years! NOTE:
+this is an \textbf{emergent property} of our new model!
+
+\textbf{Q}: Do you notice an \emph{oscillatory pattern} in abundance
+over time? NOTE: this is also an \textbf{emergent property} of our new
+model!
+
+\textbf{Q}: Why is this type of model called \textbf{density-dependent}?
+
+NOTE: if necessary, you can clone a density-dependent version of the
+grizzly model
+\href{https://insightmaker.com/insight/77058/Yellowstone-Grizzlies-DD}{here}
+
+\subsection{Grizzly bear exercise}\label{grizzly-bear-exercise}
+
+\textbf{Answer the following questions}:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\item
+  Run the grizzly bear PVA with and without the density-dependence
+  process. In each case, what is the \emph{extinction risk} after 100
+  years? In each case (with and without density-dependence), what is the
+  approximate 95\% confidence interval for the total population
+  abundance after 100 years? Under which scenario is the
+  \emph{conservation outlook} best for grizzly bears in Yellowstone
+  park?
+\item
+  For the \emph{density-independent} model, what is the extinction risk
+  if you changed yearling survival to its \textbf{lower confidence
+  limit} in the above table (from 2002-2011)? Does the \emph{parameter
+  uncertainty} in the above table make a difference for the conservation
+  outlook for this population?? NOTE: remember to change yearling
+  survival back to 0.539 for the density-independent model!
+\item
+  In each case (with and without density-dependence), what is the
+  \emph{extinction risk} if you changed the initial abundance in each
+  stage to 2? Given that a viable population is defined as a risk of
+  extinction of \textless{} 10\% over 100 years, can you identify a
+  \textbf{minimum viable population} for this population?
+\end{enumerate}
+
+\textbf{HELPFUL HINTS:}
+
+\begin{itemize}
+\tightlist
+\item
+  For the \emph{density-independent} scenario, set the yearling survival
+  rate to 0.54 -- the value estimated from 2002 to 2011.
+\item
+  All parameters aside from yearling survival should be the same between
+  the two scenarios (so that the presence/absence of the
+  density-dependence process is the only difference between the
+  scenarios). I suggest you use all parameters estimated for the period
+  2002 to 2011, just to be consistent!
+\item
+  For both scenarios, set the initial abundance to 5 for each stage (the
+  numbers observed inside the park in 1983).
+\item
+  Use the ``sensitivity testing'' option in the ``Tools'' menu to run
+  multiple simulations (\textgreater100 \emph{replicates}). You can
+  assess extinction risk using the following formula:
+\end{itemize}
+
+\(\frac{extinctions}{replicates}\)
+
+Where \emph{extinctions} is the total number of replicates where the
+abundance declined to zero, and \emph{replicates} is the total number of
+independent simulation replicates you ran. Similarly, you can assess the
+probability of failing to meet an important conervation criterion (e.g.,
+population remaining above MVP) as the fraction of replicates that
+failed to meet the specified criterion.
+
+\bookmarksetup{startatroot}
+
+\chapter*{References}\label{references}
+\addcontentsline{toc}{chapter}{References}
+
+\markboth{References}{References}
+
+\phantomsection\label{refs}
+\begin{CSLReferences}{1}{0}
+\bibitem[\citeproctext]{ref-milne1965}
+Milne, Henry, and Forbes W. Robertson. 1965. {``Polymorphisms in Egg
+Albumen Protein and Behaviour in the Eider Duck.''} \emph{Nature} 205:
+367--69.
+
+\end{CSLReferences}
+
+
+
+
+\end{document}
