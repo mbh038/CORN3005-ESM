@@ -1,0 +1,392 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "CORN3005-ESM",
+    "section": "",
+    "text": "Preface\nSource materials for the module CORN3005 Environmental Systems Modelling will appear here.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html",
+    "href": "Hardy-Weinberg/hardy-weinberg.html",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "",
+    "text": "1.1 Violation of HW assumptions\nThese are often referred to as the Hardy-Weinberg assumptions.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#violation-of-hw-assumptions",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#violation-of-hw-assumptions",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "",
+    "text": "If the assumptions are not met for a gene, the population may evolve for that gene (the gene’s allele frequencies may change).\nReasons for evolution correspond to violations of different Hardy-Weinberg assumptions. They are:\n\nmutation\nnon-random mating\ngene flow\nfinite population size (genetic drift)\nnatural selection",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#evolution-is-the-norm",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#evolution-is-the-norm",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.2 Evolution is the Norm",
+    "text": "1.2 Evolution is the Norm\n\nIn nature, populations are usually evolving.\nAll of these populations are likely to be evolving for at least some of their genes.\nEvolution means that a population is changing in its genetic makeup over generations.\nSometimes, this type of change is due to natural selection. Other times, it comes from migration of new organisms into the population, or from random events—the evolutionary “luck of the draw.”",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#hardy-weinberg-equilibrium",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#hardy-weinberg-equilibrium",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.3 Hardy-Weinberg Equilibrium",
+    "text": "1.3 Hardy-Weinberg Equilibrium\nWhat does it look like when a population is not evolving?\n\nIf a population is in a state called Hardy-Weinberg equilibrium, the frequencies of alleles, or gene versions, and genotypes, or sets of alleles, in that population will stay the same over generations\nThey will also satisfy the Hardy-Weinberg equation.\nEvolution is a change in allele frequencies in a population over time - so a population in Hardy-Weinberg equilibrium is not evolving.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#beetle-example",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#beetle-example",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.4 Beetle example",
+    "text": "1.4 Beetle example\nImagine we have a large population of beetles.\n\nThis population is infinitely large. Or, at least, large enough that it can be treated as such.\nPhenotype: The beetles of our infinitely large population come in two colours, dark grey and light grey.\nTheir colour is determined by the A gene.\nGenotype: AA and Aa beetles are dark grey, and aa beetles are light grey.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#allele-frequencies",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#allele-frequencies",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.5 Allele Frequencies",
+    "text": "1.5 Allele Frequencies\nSuppose the A allele has a frequency of 0.3, while the a allele has a frequency of 0.7.\n\nIf a population is in Hardy-Weinberg equilibrium, genotype frequencies will be related to allele frequencies by the Hardy-Weinberg equation, which we will soon meet.\nSo, we can predict the genotype frequencies we’d expect to see (if the population is in Hardy-Weinberg equilibrium) by plugging in allele frequencies as shown below:",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#hardy-weinberg-equation",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#hardy-weinberg-equation",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.6 Hardy Weinberg Equation",
+    "text": "1.6 Hardy Weinberg Equation",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#the-next-generation",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#the-next-generation",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.7 The next generation?",
+    "text": "1.7 The next generation?\nLet’s imagine that these are, in fact, the genotype frequencies we see in our beetle population:\n\\[9\\% \\text{AA}, \\quad 42\\% \\text{Aa}, \\quad 49\\% \\text{aa}\\]\n\nThis means that the beetles are in Hardy-Weinberg equilibrium!\nNow, let’s imagine that the beetles reproduce to make a next generation.\nWhat will the allele and genotype frequencies will be in that generation?",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#assumptions-made",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#assumptions-made",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.8 Assumptions made",
+    "text": "1.8 Assumptions made\n\nNone of the genotypes is any better than the others at surviving or getting mates. ie the frequency of A and a alleles in the pool of gametes (sperm and eggs) that meet to make the next\nThe beetles mate randomly (as opposed to, say, black beetles preferring other black beetles). ie reproduction is the result of two random events: selection of a sperm from the population’s gene pool and selection of an egg from the same gene pool. The probability of getting any offspring genotype is just the probability of getting the egg and sperm combinations that produce that genotype.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#the-next-generation-1",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#the-next-generation-1",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.9 The next generation",
+    "text": "1.9 The next generation",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#in-summary",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#in-summary",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.10 In summary",
+    "text": "1.10 In summary\nWhat we’ve just seen is the essence of Hardy-Weinberg equilibrium.\n\nIf alleles in the gamete pool exactly mirror those in the parent generation, and\nif they meet up randomly (in an infinitely large number of events), then\n\nthere is no reason—in fact, no way—for allele and genotype frequencies to change from one generation to the next.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#a-population-in-hardy-weinberg-equilibrium-is-not-evolving",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#a-population-in-hardy-weinberg-equilibrium-is-not-evolving",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.11 A population in Hardy-Weinberg equilibrium is not evolving",
+    "text": "1.11 A population in Hardy-Weinberg equilibrium is not evolving\n\nIn the absence of other factors, you can imagine this process repeating over and over, generation after generation, keeping allele and genotype frequencies the same.\nSince evolution is a change in allele frequencies in a population over generations, a population in Hardy-Weinberg equilibrium is, by definition, not evolving.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#is-hardy-weinburg-equilibrium-realistic",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#is-hardy-weinburg-equilibrium-realistic",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.12 Is Hardy-Weinburg equilibrium realistic?",
+    "text": "1.12 Is Hardy-Weinburg equilibrium realistic?\n\nPopulations are usually not in Hardy-Weinberg equilibrium (at least, not for all of the genes in their genome).\nInstead, populations tend to evolve: the allele frequencies of at least some of their genes change from one generation to the next.\nIf a population’s allele and genotype frequencies are changing over generations (or if the allele and genotype frequencies don’t match the predictions of the Hardy-Weinberg equation), the question is: why?",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#hardy-weinberg-assumptions",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#hardy-weinberg-assumptions",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.13 Hardy-Weinberg assumptions",
+    "text": "1.13 Hardy-Weinberg assumptions\n\nNo mutation. No new alleles are generated by mutation, nor are genes duplicated or deleted.\nRandom mating. Organisms mate randomly with each other, with no preference for particular genotypes.\nNo gene flow. Neither individuals nor their gametes (e.g., windborne pollen) enter or exit the population.\nVery large population size. The population should be effectively infinite in size.\nNo natural selection. All alleles confer equal fitness (make organisms equally likely to survive and reproduce).",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#what-if-the-assumptions-are-not-met",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#what-if-the-assumptions-are-not-met",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.14 What if the assumptions are not met?",
+    "text": "1.14 What if the assumptions are not met?\n\nIf any one of these assumptions is not met, the population will not be in Hardy-Weinberg equilibrium.\nInstead, it may evolve: allele frequencies may change from one generation to the next.\nAllele and genotype frequencies within a single generation may also fail to satisfy the Hardy-Weinberg equation",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#would-all-genes-satisfy-h-w",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#would-all-genes-satisfy-h-w",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.15 Would all genes satisfy H-W?",
+    "text": "1.15 Would all genes satisfy H-W?\nWe can think about Hardy-Weinberg equilibrium in two ways: for just one gene, or for all the genes in the genome.\n\nFor just one gene, we could check whether the above criteria are true. For example, we would ask if there were mutations in that gene, or if organisms mated randomly with regards to their genotype for that gene.\nIf we look at all the genes in the genome, the conditions have to be met for every single gene. While it’s possible that the conditions will be more or less met for a single gene under certain circumstances, it’s very unlikely that they would be met for all the genes in the genome.\n\nSo, while a population may be in Hardy-Weinberg equilibrium for some genes (not evolving for those genes), it’s unlikely to be in Hardy-Weinberg equilibrium for all of its genes (not evolving at all).",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#mechanisms-of-evolution-mutation",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#mechanisms-of-evolution-mutation",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.16 Mechanisms of evolution : Mutation",
+    "text": "1.16 Mechanisms of evolution : Mutation\n\n\nMutation is the original source of all genetic variation, but the mutation rate for most organisms is pretty low.\nSo, the impact of brand-new mutations on allele frequencies from one generation to the next is usually not large.\nHowever, natural selection acting on the results of a mutation can be a powerful mechanism of evolution!",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#non-random-mating.",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#non-random-mating.",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.17 Non-random mating.",
+    "text": "1.17 Non-random mating.\n\nIn non-random mating, organisms may prefer to mate with others of the same genotype or of different genotypes. Non-random mating won’t make allele frequencies in the population change by itself, though it can alter genotype frequencies. This keeps the population from being in Hardy-Weinberg equilibrium, but it’s debatable whether it counts as evolution, since the allele frequencies are staying the same.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#gene-flow.",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#gene-flow.",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.18 Gene flow.",
+    "text": "1.18 Gene flow.\nGene flow involves the movement of genes into or out of a population, due to either the movement of individual organisms or their gametes (eggs and sperm, e.g., through pollen dispersal by a plant). Organisms and gametes that enter a population may have new alleles, or may bring in existing alleles but in different proportions than those already in the population. Gene flow can be a strong agent of evolution.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#non-infinite-population-size-genetic-drift.",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#non-infinite-population-size-genetic-drift.",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.19 Non-infinite population size (genetic drift).",
+    "text": "1.19 Non-infinite population size (genetic drift).\nGenetic drift involves changes in allele frequency due to chance events – literally, “sampling error” in selecting alleles for the next generation. Drift can occur in any population of non-infinite size, but it has a stronger effect on small populations.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#natural-selection.",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#natural-selection.",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.20 Natural selection.",
+    "text": "1.20 Natural selection.\nFinally, the most famous mechanism of evolution! Natural selection occurs when one allele (or combination of alleles of different genes) makes an organism more or less fit, that is, able to survive and reproduce in a given environment. If an allele reduces fitness, its frequency will tend to drop from one generation to the next.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg.html#example-calculations",
+    "href": "Hardy-Weinberg/hardy-weinberg.html#example-calculations",
+    "title": "1  Hardy-Weinberg Equilibrium",
+    "section": "1.21 Example calculations",
+    "text": "1.21 Example calculations\n\n1.21.1 Calculate allele frequencies from phenotype frequencies\nSuppose in tigers there is a gene for fur colour with alleles O and w, O being dominant and w being recessive. Individuals with genotype AA or Aw have orange fur, while only those individuals that are homozygous in the recessive gene ww have white fur.\nConsider a small population of 15 of these tigers, 10 of which have orange fur, while 5 have white fur.\n!. What are the possible genotypes of the orange tigers? 2. What are the possible genotypes of the white tigers?\n\nWhat are the allele frequencies? That is, for the fur colour gene, what proportion of the alleles in the population is the dominant type W and what proportion is the recessive type w\nIf this population was in Hardy-Weinberg equilibrium, what would be the frequencies of the possible genotypes AA, Aw and ww?",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Hardy-Weinberg Equilibrium</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg_example.html",
+    "href": "Hardy-Weinberg/hardy-weinberg_example.html",
+    "title": "2  Hardy-Weinberg example one: hedgehog spines",
+    "section": "",
+    "text": "2.1 Allele frequencies p and q\nSuppose hedgehogs have a gene for spine colouration that has two alleles, A and a. Let allele A be dominant and give dark coloured spines, while allele a is recessive and gives light coloured spines.\nHence there are two phenotypes - hedgehogs with dark spines and hedgehogs with light coloured spines.\nA sample of N = 50 hedgehogs is gathered, through arrivals at a local rescue centre. Of these it is found that 39 have dark spines and 11 have light spines.\nWhat about the genotypes of these hedgehogs? Given that there are two alleles of this gene, and that each individual has two copies of the allele, three genotypes are possible: Homozygous AA, heterozygous Aa and homozygous aa. Further, the total number of alleles in the sample must be 2* N = 100\nWe know that the hedgehogs with light coloured spines must be homozygous in the recessive allele aa. If they had even a single copy of the dominant A allele, they would have dark coloured spines.\nThe 39 dark coloured hedgehogs must have genotype AA or Aa, but we cannot tell from simple observation how many of each there are among all 39.\nTo determine the genotype counts among the dark hedgehogs, we send genetic material away to a genetic sequencing lab.They tell us that there are 16 homozygous AA hedgehogs and 23 heterozygous Aa hedgehogs. We know already that the other 11 hedgehogs, the ones that have light coloured spines, are of genotype aa, the only psossibl other genotype. So, in summary, our populations consists of\nNor do we know how many alleles of type A there are, and how many of type a there are among the total of 100 alleles altogether. We will find it more useful to think anyway not of the number of A or of a alleles in the sample, but of the proportion of all of them that are A and the proportion that are a. Following convention, we will use p to denote the proportion of all the alleles that is the dominant one, A in this case, and q to denote the proportion of all alleles that are the recessive allele (a, in this case). Since every allele is either A or a, we know that the two proportions must add up to 1:\n\\[p+q = 1\\]\nTo determine each of p and q, we need to divide the total number of A alleles by the total number of alleles of either type. This latter number, we know, is 2N = 100, since each hedgehog has two alleles, either AA, Aa or aa. To determine the number of A alleles, we recall that each dark hedgehog that is homozygous AA will have two of these, while each hedgehog that is heterozygous Aa will have one. Thus,\n\\[\n\\begin{align*}\np&=\\frac{\\text{Total number of A alleles}}{\\text{Total number of alleles}}\\\\\n&=\\frac{2 AA + Aa}{2N}\\\\\n&=\\frac{2\\times 16 + 23}{2\\times 50}\\\\\n&=\\frac{55}{100}\\\\\n&=0.55\n\\end{align*}\n\\]\nwhere, here, AA denotes the number of individuals with genotype AA, Aa the number with genotype Aa and aa the number with genotype aa. A similar calculation for the a allele yields:\n\\[\n\\begin{align*}\nq&=\\frac{\\text{Total number of a alleles}}{\\text{Total number of alleles}}\\\\\n&=\\frac{2 aa + Aa}{2N}\\\\\n&=\\frac{2\\times 11 + 23}{2\\times 50}\\\\\n&=\\frac{45}{100}\\\\\n&=0.45\n\\end{align*}\n\\] We note that our values for p and q do add up to one, as they should..",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Hardy-Weinberg example one: hedgehog spines</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg_example.html#allele-frequencies-p-and-q",
+    "href": "Hardy-Weinberg/hardy-weinberg_example.html#allele-frequencies-p-and-q",
+    "title": "2  Hardy-Weinberg example one: hedgehog spines",
+    "section": "",
+    "text": "Frequency\n\n\n\nIn this context, ‘frequency’ means proportion and we will sometimes use the terms interchangeably. So, if an allele of a gene had a frequency of 0.64 that would mean that 64% of the alleles of that gene were of that type. When there are two alleles of a gene, their frequencies are commonly referred to as p and q, with p usually denoting the dominant allele, if there is one. The frequencies of all the alleles of a gene must add up to one.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Hardy-Weinberg example one: hedgehog spines</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg_example.html#hardy-weinberg-expected-values-for-the-genotype-counts",
+    "href": "Hardy-Weinberg/hardy-weinberg_example.html#hardy-weinberg-expected-values-for-the-genotype-counts",
+    "title": "2  Hardy-Weinberg example one: hedgehog spines",
+    "section": "2.2 Hardy-Weinberg expected values for the genotype counts",
+    "text": "2.2 Hardy-Weinberg expected values for the genotype counts\nSo far, all the numberss observed or calculated are true for this population of hedgehogs, whether that is the number of each phenotype or genotype, or the allele propotions p and q.\nNow we calculate the genotype numbers we would expect if the Hardy-Weinberg assumptions hold. To imagine what this means, it helps here to think of the population of hedgehogs as arising from two big bags, one full of N male gametes, the other full of N female gametes. Each of the gametes will contain one copy of the chromosome on which our gene for spine colour sits (and also one copy of all the other chromosomes, but we can ignore them here). A proportion p of these gametes will have the A allele for our gene and a proportion q will have the a allele. This is true overall, and if the population is very large (another Hardy-Weinberg assumption) this will be separately true for both the female and the male gametes. Each hedgehog arises from the union of one female and one male gamete. Under the Hardy-Weinberg assumption of random mating throughout the population, each of these gametes is chosen randomly from its respective bag. The probability that any female gamete drawn from its bag has allele A is p. The same is true for the male gamete. Hence the probability that a hedgehog in our population has genotype AA is p2. Hence the proportion of the population that we can expect to have this genotype is also p2, and hence too, the number of hedgehogs we would expect to have this genotype is this proportion multiplied by the total size N of the population.\nHence, if the Hardy-Weinberg assumptions hold, we would expect to have N x p2 = 50 x 0.55 x 0.55 = 15.125 homozygous AA hedgehogs.\n\n\n\n\n\n\nMeaning of the term ‘expected’\n\n\n\nNote the usage of the word expected. Just because we say we expect 15.1 homozygous AA hedgehogs, that does not mean we would necessarily get exactly that many (even if fractional hedgehogs were possible!) even if the Hardy-Weinberg assumptions were met. It works probablistically. If a proportion p of the gametes of each sex contain allele A, then the probability that an individual hedgehog will have genotype AA is p2 = 0.303, assuming the H-W assumptions apply. In an infinitely large population of hedgehogs, the proportion that actually had that genotype would also be p2, but in a finate population, especially one that was small, there would very likely be deviation eiather side of this expected proportion. In the same way, if we had a fair coin, we would expect to get heads roughly 50% 0f the time if we tossed it a million or a squillion times, but would not be phased if we got a number slightly different from that when we tossed it a few times. Each toss could go either way.\nThe thing is, how far off the expected number of AA alleles, coin tosses that turned up heads or whatever can we get in our observed numbers before we can no longer credibly hold on to our belief that the hedgehogs are in Hardy-Weinberg equilibrium or that the coin is not fair?\nThat is what we turn to next.\n\n\nThe expected number of homozygous aa individuals would likewise be N x q2 = 50 x 0.45 x 0.45 = 10.125\nHeterozygous individuals can be formed by getting an A allele from the male gamete and an a allele from the female gamete, or the reverse. Either way, the probability of that happening if Hardy-Weinberg holds and the gametes are selected randomly from their respective bags is pq, so that the total probability of an individual being heterozygous is 2 pq and thus the expected number of heterozygous individuals would be N x 2 pq = 50 x 2 x 0.55 x 0.45 = 24.75\n\n\n\n\n\n\nArithmetic check\n\n\n\nCheck that sum of the expected numbers of the three genotypes is equal to the populations size N = 50.\n\n\nSo, in summary, the expected numbers for each genotype are:\n\n\n\n\n\n\n\n\n\nGenotype\nCalculation\nExpected number E\n\n\n\n\n\nAA\nN x p2 = 50 x 0.55 x 0.55\n15.125\n\n\n\nAa\nN x 2 pq = 50 x 2 x 0.55 x 0.45\n24.75\n\n\n\naa\nN x q2 = 50 x 0.45 x 0.45\n10.125",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Hardy-Weinberg example one: hedgehog spines</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg_example.html#compare-observed-with-expected-numbers",
+    "href": "Hardy-Weinberg/hardy-weinberg_example.html#compare-observed-with-expected-numbers",
+    "title": "2  Hardy-Weinberg example one: hedgehog spines",
+    "section": "2.3 Compare observed with expected numbers",
+    "text": "2.3 Compare observed with expected numbers\nSo now we have our expected counts E for the three genotypes, if the population is in Hardy-Weiberg equilibrium, that we can compare with the actual observed counts O:\n\n\n\nGenotype\nPhenotype\nObserved count O\nExpected count E\n\n\n\n\nAA\ndark\n16\n15.125\n\n\nAa\ndark\n23\n24.75\n\n\naa\nlight\n11\n10.125\n\n\n\nThe observed and the expected countss for each genotype are not exactly equal, but we should not be surprised by that. Are they, though, so far apart that we can no longer credibly believe that this hedgehog population is in Hardy-Weinberg equilibrium for the gene for spine colouration?\nTo find out, we need to use a Chi-Square Goodness of Fit Test.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Hardy-Weinberg example one: hedgehog spines</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg_example.html#chi-square-goodness-of-fit-test",
+    "href": "Hardy-Weinberg/hardy-weinberg_example.html#chi-square-goodness-of-fit-test",
+    "title": "2  Hardy-Weinberg example one: hedgehog spines",
+    "section": "2.4 Chi-Square Goodness of Fit Test",
+    "text": "2.4 Chi-Square Goodness of Fit Test\nThe idea of this test is, first, to create a measure, the so-called chi-square statistic, of how far the observed genotype counts are from the expected counts, under a null hypothesis that the Hardy-Weinberg conditions are met and, second, to determine how likely it is that that difference would be as large as it is, or larger, if the null hypothesis were true.\nLet us calculate the Chi-square statistic, denoted as \\(\\chi^2\\). To do this we take the difference betwen the observed and expected number for each of the genotypes, we square this difference and then we divide by the expected number for the genotype. Then we add all these terms together:\n\\[\n\\begin{align*}\n\\chi^2 &= {\\frac{(O-E)^2}{E}}_\\text{AA} + {\\frac{(O-E)^2}{E}}_\\text{Aa} + {\\frac{(O-E)^2}{E}}_\\text{aa}\\\\\n&=\\frac{(16-15.125)^2}{15.125} +\\frac{(23-24.75)^2}{24.75} + \\frac{(11-10.125)^2}{10.125}\\\\\n&= 0.0506 + 0.124 + 0.076\\\\\n&= 0.250\n\\end{align*}\\\\\n\\] Note that this expression for \\(\\chi^2\\) is indeed a measure of how far the observed counts differ from the expected values, under the null of HW being true for this case. The more the observed counts differ from the expected values, the bigger \\(\\chi^2\\) becomes. If they were exactly equal to the expected values then \\(\\chi^2\\) would be equal to zero. Note too that \\(\\chi^2\\) can never be zero, since it is the sum of terms that must each be positive.\nThis \\(\\chi^2\\) follows a distribution, known as a \\(\\chi^2\\) distribution for (in this case) 1 degree of freedom. It is plotted below in Figure 2.1 as a ‘probability density function’. You may have met one of these before, for the normal distribution. The way to understand it is that the area under the curve between and two values of \\(\\chi^2\\) on the x-axis gives the probability of \\(\\chi^2\\) being in that range. In particular, the area under the curve to the right of a given value of \\(\\chi^2\\) gives the probability that \\(\\chi^2\\) would have that value, or greater. This probability is the famous p-value: the probability of gettng data as different from the null prediction as ours is, or more different, if the null were true. In this case that means the probability of getting a \\(\\chi^2\\) value, as big or bigger than the one we got.\n\n\n\n\n\n\nDegrees of freedom - optional\n\n\n\ntldr: In Hardy-Weinberg problems such as this, with two alleles and three genotypes, there is one degree of freedom.\nYou see the term ‘degrees of freedom’ a lot in statistics. It refers to the number of independent ways that the data can deviate from the null. This opaque phrase translates as: the number of free dimensions in the observed data minus the number of free parameters fitted under the null.\nLet us consider the residual values for each genotype - that is, the difference O-E, for each genotype, between the observed and expected values.\nThere are three residuals, one for each genotype - so our ‘free dimension’ number is three\nHowever, these residuals must satisfy two constraints:\n\nThey sum to zero, because both sets of counts sum to N: \\[O_{AA} + O_{Aa} + O_{aa} - (E_{AA} +E_{Aa} +E{aa}) = 0\\]\nBecause, from the observed allele counts, the observed and expected counts of A alleles agree exactly: \\[2(O_{AA} − E_{AA} + (O_{Aa} − E_{Aa}) = 0\\]\n\nThree residuals with two constraints leaves one free residual, hence 1 df.\n\n\n\n\n\n\n\n\n\n\nFigure 2.1: A Chi-square probability density function for one degree of freedom. The total area under the curve is one and the area under it between any two values of \\(\\\\chi^2\\) is the probability of \\(\\\\chi^2\\) being in that range. The area shaded blue is the area under the curve to the right of the \\(\\\\chi^2\\) value of 0.25. This is the probability of getting a \\(\\\\chi^2\\) value of 0.25 or greater, and thus is the probability of getting genotype counts as different, or more different, from the Hardy-Weinberg predictions as the ones we got\n\n\n\n\n\nFor our data, we find \\(\\chi^2\\) = 0.25. The area under a \\(\\chi^2\\) curve for one degree of freedom, to the right of this value of \\(\\chi^2\\) is 0.617. We call this value the p-value of the the \\(\\chi^2\\) test: the probability of getting a \\(\\chi^2\\) value this big or bigger if the null were true. I’ll repeat, this is the same thing as the probability of getting observed values as far or further from the expected values as oours were, if the null (Hardy-Winberg holds) were true.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Hardy-Weinberg example one: hedgehog spines</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg_example.html#conclusion",
+    "href": "Hardy-Weinberg/hardy-weinberg_example.html#conclusion",
+    "title": "2  Hardy-Weinberg example one: hedgehog spines",
+    "section": "2.5 Conclusion",
+    "text": "2.5 Conclusion\nThe p-value we get is 0.617. Remember that p is a probability, so can only have values in the range 0 to 1. Our p-value is (much) bigger than 0.05, the commonly used threshold (known as the significance level) for deciding whether or not to reject a null hypothesis. If p is less than the chosen signficance level, we reject the null. If it isn’t we do not reject the null. Here, p is much bigger than 0.05 so we emphatically do not reject the null. It is very likely that we could have got genotype counts as different as ours from the expected values predicted by Hardy-Weinberg equilibrium, even if all the assumptions of Hardy-Weinberg equlibrium are met.\nThus our observations are consistent with Hardy-Weinberg. We find no evidence from the data that the hedgehog population is not in Hardy-Weinberg equilibrium for the spine colouration gene. That doesn’t mean that it definitely is in H-W equilibrium. It just means we have no evidence from this data that it isn’t.\nIn the same way, if we tossed a coin 100 times and got 48 heads and 52 tails, that would not constitute evidence that the coin is not fair (that is, one for which heads and tails are equally likely) despite that we didn’t get exactly the expected results of 50 heads and 50 tails. If the coin is fair the probability of getting 48 or fewer heads and 52 or more tails turns out to be 0.76, so getting the results we got is quite likely even if the coin is fair. On the other hand, if we got 30 heads and 70 tails, the probability of that is very, very small with a fair coin, so we would reject the null and decide that the coin is not fair.\nSo, don’t imagine that Hardy-Weinberg is not satisfied just because the observed countss of the different genotypes are not exactly the same as the expected values. The question is, by how much do they differ, and how likely would that be if Hardy-Weinberg holds. A chi-square analysis tells you that.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Hardy-Weinberg example one: hedgehog spines</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg_example.html#doing-the-chi-square-analysis-using-r---optional",
+    "href": "Hardy-Weinberg/hardy-weinberg_example.html#doing-the-chi-square-analysis-using-r---optional",
+    "title": "2  Hardy-Weinberg example one: hedgehog spines",
+    "section": "2.6 Doing the chi-square analysis using R - optional",
+    "text": "2.6 Doing the chi-square analysis using R - optional\nTo actually calculate the \\(\\chi^2\\) statistic and p-value in a Hardy-Weinberg problem we would now almost always use software. Here is one way to do it using R.\nFor this to work, you will need to have installed R and RStudio. Then, open RStudio.\nIn the console pane (bottom left of the RStudio window) we can type in the following code, one line at a time. Don’t bother with the comments, which are those lines that begin with a # symbol.\n\n# observed counts\nobserved &lt;- c(AA = 16, Aa =  23, aa =  11)   \nN &lt;- sum(observed)\n\n# allele frequencies\np &lt;- (2 * observed[\"AA\"] + observed[\"Aa\"]) / (2 * N)\nq &lt;- 1 - p\n\n# expected counts\nexpected &lt;- N * c(p^2, 2 * p * q, q^2)\n\n# calculate chi-squared (X2 )statistic\nX2 &lt;- sum((observed - expected)^2 / expected)\n\n# calculate p-value\npchisq(X2, df = 1, lower.tail = FALSE)\n\n[1] 0.617",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Hardy-Weinberg example one: hedgehog spines</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg-chisq-eider-duck.html",
+    "href": "Hardy-Weinberg/hardy-weinberg-chisq-eider-duck.html",
+    "title": "3  Hardy-Weinberg example two: Eider ducks",
+    "section": "",
+    "text": "3.1 Calculation of frequencies of F and S alleles.\nWe assume here that you have already followed the previous exercise on hedgehog spine colouration.\nAn iconic study by Milne and Robertson (Milne and Robertson 1965) used starch-gel electrophoresis to show that a population of Scottish Eider ducks (Somateria mollissima) at Forvie, by the estuary of the river Ythan in north-east Scotland, has two codominant alleles of a gene that codes for egg-white protein. One variant of the protein migrates quickly through the gel used in the electrophoresis and one migrates slowly. In the following, we use F to denote the allele that codes for the fast protein and S for the one that codes for the slow.\nBy studying the frequencies of these alleles and comparing the results with the expectations under Hardy-Weinberg (HW) equilibrium, they could establish whether this population of Eiders met the assumptions of HW - large population, random mating, no mutation, no natural selection, no gene flow in or out of the population.\nThey studied 67 individual ducks and found\nIs this population of ducks in Hardy-Weinberg equlibrium? To answer that, we need to find out what counts would be expected under Hardy-Weinberg equilibrium, based on the probabilities that any individual would have any one of the three possible genotypes.\nLet us use p to denote the frequency of the F allele and q to denote the frequency of the S allele.\nWe know\n\\[\n\\begin{align*}\np&=\\frac{\\text{Total number of F alleles}}{\\text{Total number of alleles}}\\\\\n&=\\frac{2 FF + FS}{2N}\\\\\n&=\\frac{2\\times 37 + 24}{2\\times 67}\\\\\n&=\\frac{98}{134}\\\\\n&=0.7313\n\\end{align*}\n\\]\nWe know that \\(q = p-1 = 0.2687\\), but let’s caclulate it here from first principles just as we did for p, as a check on our arithmetic:\n\\[\n\\begin{align*}\nq&=\\frac{\\text{Total number of S alleles}}{\\text{Total number of alleles}}\\\\\n&=\\frac{2 SS + FS}{2N}\\\\\n&=\\frac{2\\times 6 + 24}{2\\times 67}\\\\\n&=\\frac{36}{134}\\\\\n&=0.2687\n\\end{align*}\n\\]\nNote that \\(p + q = 1\\), as they must. There are two alleles, so their respective proportions must add up to one.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hardy-Weinberg example two: Eider ducks</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg-chisq-eider-duck.html#calculation-of-frequencies-of-f-and-s-alleles.",
+    "href": "Hardy-Weinberg/hardy-weinberg-chisq-eider-duck.html#calculation-of-frequencies-of-f-and-s-alleles.",
+    "title": "3  Hardy-Weinberg example two: Eider ducks",
+    "section": "",
+    "text": "Frequency\n\n\n\nIn this context, ‘frequency’ means proportion. So, if an allele of a gene had a frequency of 0.64 that would mean that 64% of the alleles of that gene were of that type. When there are two alleles of a gene, their frequencies are commonly referred to as p and q, with p usually denoting the dominant allele, if there is one. The frequencies of all the alleles of a gene must add up to one.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hardy-Weinberg example two: Eider ducks</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg-chisq-eider-duck.html#calculate-expected-number-of-each-genotype-under-h-w",
+    "href": "Hardy-Weinberg/hardy-weinberg-chisq-eider-duck.html#calculate-expected-number-of-each-genotype-under-h-w",
+    "title": "3  Hardy-Weinberg example two: Eider ducks",
+    "section": "3.2 Calculate expected number of each genotype under H-W",
+    "text": "3.2 Calculate expected number of each genotype under H-W\n\n\n\n\n\n\n\n\n\n\n\n\nGenotype\nExpected frequency\n\n\nExpected count E\n\n\n\n\n\n\nFF\np2\n= 0.7313 x 0.7313\n= 0.5349\nN x p2\n= 67 x 0.5349\n= 35.84\n\n\nFS\n2 pq\n= 2 x 0.7313 x 0.2687\n= 0.3930\nN x 2 pq\n= 67 x 0.3930\n= 26.33\n\n\nSS\nq2\n= 0.2687 x 0.2687\n= 0.07218\nN x q2\n= 67 x 0.07218\n= 4.84\n\n\n\nNote that \\(p^2 + 2pq + q^2 = 1\\), as must also be the case. There are three genotypes, so their respective proportions under HW (or any other scenario) must add up to 1.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hardy-Weinberg example two: Eider ducks</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg-chisq-eider-duck.html#compare-observed-and-expected-numbers",
+    "href": "Hardy-Weinberg/hardy-weinberg-chisq-eider-duck.html#compare-observed-and-expected-numbers",
+    "title": "3  Hardy-Weinberg example two: Eider ducks",
+    "section": "3.3 Compare observed and expected numbers",
+    "text": "3.3 Compare observed and expected numbers\n\n\n\nGenotype\nObserved count\nExpected count\n\n\n\n\nFF.\n37\n35.84\n\n\nFS.\n24\n26.33\n\n\nSS.\n6.\n4.84.\n\n\n\nThese look very similar. It looks as though the duck population is in Hardy-Weinberg equilibrium. To check, we carry out a Chi-square goodness of fit test, with one degree of freedom\n\n# observed counts\nobserved &lt;- c(AA = 37, Aa =  24, aa =  6)   \nN &lt;- sum(observed)\n\n# allele frequencies\np &lt;- (2 * observed[\"AA\"] + observed[\"Aa\"]) / (2 * N)\nq &lt;- 1 - p\n\n\n\nAllele Frequencies:\n\n\np (F allele) = 0.7313\n\n\nq (S allele) = 0.2687\n\n\np + q = 1.0000\n\n\n\n# Expected genotype frequencies under HW\nexpected_frequencies &lt;- c(p^2, 2 * p * q, q^2)\n\n\n\nExpected genotype Frequencies:\n\n\np^2 (FF genotype) = 0.5349\n\n\n2pq (FS genotype) = 0.3930\n\n\nq^2 (SS genotype) = 0.0722\n\n\np^2 + 2pq + q^2 = 1.0000\n\n\n\n# expected counts\nexpected &lt;- N * c(p^2, 2 * p * q, q^2)\n\n\n\nObserved counts: \n\n\n37 24 6\n\n\nExpected counts: \n\n\n35.84 26.33 4.84\n\n\n\n# calculate chi-squared (X2 )statistic\nX2 &lt;- sum((observed - expected)^2 / expected)\n\n\n\nχ² statistic: 0.5240\n\n\n\n# calculate p-value\np_value &lt;- pchisq(X2, df = 1, lower.tail = FALSE)\n\n\n\np-value: 0.4691\n\n\nFigure 3.2 shows what this results looks like:\n\n\n\n\n\n\n\n\nFigure 3.2: A Chi-square probability density function for one degree of freedom. The total area under the curve is one and the area under it between any two values of \\(\\\\chi^2\\) is the probability of \\(\\\\chi^2\\) being in that range. The area shaded blue is the area under the curve to the right of the \\(\\\\chi^2\\) value of 0.524. This is the probsbility of getting a \\(\\\\chi^2\\) value of 0.524 or greater, and thus is the probability of getting genotype numbers as different, or more different, from the Hardy-Weinberg predictions as the ones we got.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hardy-Weinberg example two: Eider ducks</span>"
+    ]
+  },
+  {
+    "objectID": "Hardy-Weinberg/hardy-weinberg-chisq-eider-duck.html#conclusion",
+    "href": "Hardy-Weinberg/hardy-weinberg-chisq-eider-duck.html#conclusion",
+    "title": "3  Hardy-Weinberg example two: Eider ducks",
+    "section": "3.4 Conclusion",
+    "text": "3.4 Conclusion\nThe Chi-square goodness of fit test gives a p-value of 0.469. This is much greater than 0.05, so we do not reject the null hypothesis, which is that the duck population is in Hardy-Weinberg equilibrium. We would normally expect this for any large outbreeding population. if mutation or natural selection are occurring (they must be, at some pace or other) then their effects must be small.\n\n\n\n\nMilne, Henry, and Forbes W. Robertson. 1965. “Polymorphisms in Egg Albumen Protein and Behaviour in the Eider Duck.” Nature 205: 367–69.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hardy-Weinberg example two: Eider ducks</span>"
+    ]
+  },
+  {
+    "objectID": "simple_climate_model.html",
+    "href": "simple_climate_model.html",
+    "title": "4  Simple Climate Model",
+    "section": "",
+    "text": "For this chapter you may find it useful to have this RStudio project folder if you wish to follow along and try out the exercises at the end.\n\nlibrary(tidyverse)\nlibrary(here)\nlibrary(cowplot())\n\n\n4.0.1 A brief review of radiation\nAll bodies emit radiation across the electromagnetic spectrum. The wavelength of peak intensity is determined by the temperature of the body, as is the total amount of radiation emitted. In fact, the Stefan-Boltzmann law tells us that if a body has a temperature \\(T_e\\) then\n\\[\n\\text{total radiation emitted per square metre of surface} = \\sigma T_e^4\n\\] where \\(T_e\\) is known as the emission temperature and \\(\\sigma\\) = 5.67 x 10-8 Wm-2K-4 is the Stefan-Boltzmann constant\n\nHotter things emit more radiation\nThe wavelength of peak intensity is lower for hotter things.\n\nFrom this we can work out the emission temperature of the earth \\(T_e\\).\nEmission Temperature of the Earth\nThe basic idea is that Earth is in energy balance — the power it absorbs from the Sun equals the power it radiates back to space (averaged over time).\n\nIncoming solar power absorbed:\nThe Sun hits a circular cross-section of Earth (area = \\(\\pi R^2\\)), delivering \\(S\\) watts per square metre. But Earth reflects some of that — the fraction reflected is the albedo α. So the power absorbed is:\n\\[\nS \\times \\pi R² \\times (1 − \\alpha)\n\\]\n\nOutgoing thermal radiation:\nEarth radiates from its entire surface (area = \\(4\\pi R^2\\)) as a blackbody, following the Stefan-Boltzmann law:\n\\[\nσT_e⁴ \\times 4πR²\n\\]\nThe \\(\\sigma T_e^4\\) part is just the power radiated per square metre by a blackbody at temperature \\(T_e\\) — this is the Stefan-Boltzmann law, where \\(\\sigma \\approx 5.67 × 10^{-8}\\) W/m²/K⁴ is the Stefan-Boltzmann constant.\n\nSetting them equal:\n\\[\nS × πR² × (1 − α) = σT_e⁴ × 4πR²\n\\]\nThe πR² cancels from both sides, giving:\n\\[\nS(1 − α) = 4σT_e⁴\n\\]\nRearranging for T_e:\n\\[\nT_e = \\left[\\frac{ S(1 − α) }{ 4σ }\\right]^{1/4}\n\\] The factor of 4 comes from the geometry — Earth intercepts sunlight as a disc but radiates as a sphere, and a sphere has 4× the area of its circular cross-section. It’s essentially averaging the incoming solar intensity over the whole surface.\nPutting in numbers, we can find \\(T_e\\). \\(S\\), the solar intensity at the top of the Earth’s atmosphere is 1364 W m^2, \\(\\sigma\\) is the Stefan-Boltzmann constant defined above and \\(\\alpha\\), the average albedo of the whole Earth system as seen from space is about 0.3. Hence\n$$ \\[\\begin{align}\nT_e &= \\left[\\frac{ S(1 − α) }{ 4σ }\\right]^{1/4}\\\\\n&=\\left[\\frac{ 1364\\times(1 − 0.3) }{ 4 \\times 5.67\\times 10^{-8} }\\right]^{1/4}\\\\\n&=255 \\text{K}\n\n\\end{align}\\] $$ We note in passing here that the actual average surface temperature of the Earth is somewhat higher than this, at about 288 K.\nSolar Radiation\n\n\n\n\n\n\n\n\n\n\nThe spectrum peaks in the visible range\nMost energy is at these wavelengths.\nIt is no coincidence that our eyes are sensitive to this range of wavelengths!\nLonger wavelengths are called “infrared”, shorter wavelengths are called “ultraviolet”.\n\nThe shape of the spectrum is a fundamental characteristic of radiative emissions (think about the colour of burning coals in a fire – cooler = red, hotter = white)\nTheory and experiments tell us that both the total flux of emitted radiation, and the wavelength of maximum emission, depend only on the temperature of the source.\nThe theoretical spectrum was worked out by Max Planck around the beginning of the 20th century,and is therefore known as the “Planck” spectrum (or simply the black body spectrum).\n**Effect on spectrum of change of temperature\n\n\n\n\n\n\n\n\n\nGoing from cool to warm:\n\nthe total emission increases - hotter things shine more brightly\nmaximum emission occurs at shorter wavelengths.\nThe integral of these curves over all wavelengths gives us our familiar \\(\\sigma T^4\\)\n\nMathematically it turns out that\n\\[\nλ_{max} T = \\text{constant}\n\\]\n(known as Wien’s displacement law).\nBy fitting the observed solar emission to a blackbody curve, we can deduce that the emission temperature of the sun is about 6000 K.\nKnowing this, and knowing that the solar spectrum peaks at 0.6 micrometers, we can calculate the wavelength of maximum terrestrial radiation as\n\\[\nλ_{max}^{Earth} = 0.6 ~ \\mu m \\frac{6000}{255} = 14 ~ \\mu m\n\\]\nThis is in the far-infrared part of the spectrum.\n\n\n4.0.2 Global Energy Budget\n\n\n\n\n\n\n\n\n\n\n\n4.0.3 Outgoing longwave radiation (OLR)\n\\[ \\text{OLR} = \\tau\\sigma T_s^4 \\]\nWhere \\(T_s\\) is the globally averaged surface temperature = 288 K, \\(\\sigma\\) is the Stefan-Boltzmann constant = 5.67 x 10-8 Wm-2K-4.\nGiven that OLR = 239 Wm-2 we find that \\(\\tau\\), the transmissivity of the atmosphere to long wave radiation, is about 0.61:\n\\[\\tau \\approx 0.61\\]\n\n\n4.0.4 A one layer atmosphere\n\n\n\n\n\n\n\n\n\n\n4.0.4.1 Assumptons:\n\nThe atmosphere is a single layer of air at temperature \\(T_a\\)\nThe atmosphere is completely transparent to shortwave solar radiation.\nThe surface absorbs shortwave radiation \\((1-\\alpha)Q\\) where \\(\\alpha\\) iis the surface albedo.\nThe atmosphere is completely opaque to infrared radiation\nBoth surface and atmosphere emit radiation as blackbodies (\\(\\sigma T_s^4, \\sigma T_a^4\\))\nThe atmosphere radiates equally up and down (\\(\\sigma T_a^4\\))\nThere are no other heat transfer mechanisms\n\n\n\n4.0.4.2 Energy balance for the surface\n\\[\n\\begin{split}\n\\begin{align*}\n\\text{energy in} &= \\text{energy out} \\\\\n(1-\\alpha) Q + \\sigma T_a^4 &= \\sigma T_s^4 \\\\\n\\end{align*}\n\\end{split}\n\\]\nThe presence of the atmosphere above means there is an additional source term: downwelling infrared radiation from the atmosphere.\nWe call this the back radiation.\n\n\n4.0.4.3 Energy Balance for the atmosphere\n\\[\n\\begin{split}\n\\begin{align}\n\\text{energy in} &= \\text{energy out} \\\\\n\\sigma T_s^4 &= A\\uparrow + A\\downarrow = 2 \\sigma T_a^4 \\\\\n\\end{align}\n\\end{split}\n\\] which means that\n\\[\nT_s = 2^\\frac{1}{4} T_a \\approx 1.2 T_a\n\\]\nand\n\\[\nT_a^4 = \\frac{1}{2}T_s^4\n\\]\nSo we have just determined that, in order to have a purely radiative equilibrium, we must have \\(T_s &gt; T_a\\)\nThe surface must be warmer than the atmosphere.\n\n\n4.0.4.4 Solve for the radiative equilibrium surface temperature\nNow we can eliminate the term involving \\(T_a\\) from the surface equation to find\n\\[\n\\frac{1}{2} \\sigma T_s^4 = (1-\\alpha) Q\n\\]\nand use the definition of the emission temperature \\(T_e\\) to write\n\\[\n(1-\\alpha) Q = \\sigma T_e^4\n\\]\nIn fact, in this model, \\(T_e\\) is identical to the atmospheric temperature \\(T_a\\) , since all the OLR originates from this layer.\nSolve for the surface temperature:\n\\[\nT_s = 2^\\frac{1}{4} T_e\n\\]\nPutting in observed numbers (that the OLR = 239 Wm-2, from which we deduce that \\(T_e\\) = 255 K) gives a surface temperature of\n\\[\nT_s = 303\\text{K}\n\\]\nThis model is one small step closer to reality: surface is warmer than atmosphere, emissions to space generated in the atmosphere, atmosphere heated from below and helping to keep surface warm.\n\n\n4.0.4.5 Why does this model overpredict the surface temperature\nOur model now overpredicts the surface temperature by about 15ºC (303 K versus the observed 288 K).\nIdeas about why?\nBasically we just need to read our list of assumptions above and realize that none of them are very good approximations:\n\nThe atmosphere absorbs some solar radiation.\nThe atmosphere is NOT a perfect absorber of longwave radiation\nAbsorption and emission varies strongly with wavelength (atmosphere does not behave like a blackbody).\nEmissions are not determined by a single temperature \\(T_a\\) but by the detailed vertical profile of air temperature.\nEnergy is redistributed in the vertical by a variety of dynamical transport mechanisms (e.g. convection and boundary layer turbulence).\n\n\n\n\n4.0.5 The two-layer grey gas model\nLet’s generalize the above model just a little bit to build a slighly more realistic model of longwave radiative transfer.\nWe will address two shortcomings of our single-layer model:\n\nNo vertical structure\n100% longwave opacity\n\nRelaxing these two assumptions gives us what turns out to be a very useful prototype model for understanding how the greenhouse effect works\n\n4.0.5.1 Assumptions\n\nThe atmosphere is transparent to shortwave radiation (still)\nDivide the atmosphere up into two layers of equal mass (the dividing line for this turns out to be at 500 hPa pressure level)\nEach layer absorbs only a fraction \\(\\epsilon\\) of whatever longwave radiation is incident upon it.\nWe will call the fraction the absorptivity of the layer.\nAssume \\(\\epsilon\\) is the same in each layer\n\nThis is called the grey gas model, where grey here means the emission and absorption have no spectral dependence (same at every wavelength).\nWe can think of this model informally as a “leaky greenhouse”.\nNote that the assumption that \\(\\epsilon\\) is the same in each layer is appropriate if the absorption is actually carried out by a gas that is well-mixed in the atmosphere.\nOut of our two most important absorbers:\n\nCO2 is well mixed\nH2O is not (mostly confined to lower troposphere due to strong temperature dependence of the saturation vapor pressure).\n\nBut we will ignore this aspect of reality for now..\n\n\n4.0.5.2 Kirchoff’s Law\nIn order to build our model, we need to introduce one additional piece of physics known as Kirchoff’s Law:\n\\[\n\\text{absorptivity} = \\text{emissivity}\n\\]\nSo if a layer of atmosphere at temperature \\(\\textbf{T}\\) absorbs a fraction \\(\\epsilon\\) of incident longwave radiation, it must emit\n\\[\n\\epsilon\\sigma T^4\n\\]\nboth up and down.\n\n\n4.0.5.3 A sketch of the radiative fluxes in the 2-layer atmosphere\n\n\n\n\n\n\n\n\n\n\nSurface temperature is \\(T_s\\)\nAtm. temperatures are \\(T_0, T_1\\), where \\(T_0\\) is closest to the surface.\nAbsorptivity of atm layers is \\(\\epsilon\\)\nSurface emission is \\(\\sigma T_s^4\\)\nAtm emission is \\(\\epsilon \\sigma T_0^4, \\epsilon \\sigma T_1^4\\) (up and down)\nAbsorptivity = emissivity for atmospheric layers\na fraction \\((1-\\epsilon)\\) of the longwave beam is transmitted through each layer\n\n\n\n4.0.5.4 Tracing the upwelling beam of longwave radiation\nLet’s think about the upwelling beam of longwave radiation, which we denote \\(U\\)\n\n\n4.0.5.5 Surface to layer 0\nWe start at the surface. The upward flux from the surface to layer 0 is\n\\[\nU_0 = \\sigma T_s^4\n\\]\n(just the emission from the suface).\n\n\n4.0.5.6 Layer 0 to Layer 1\nNow following this beam upward, we first recognize that a fraction \\(\\epsilon\\) of this beam is absorbed in layer 0.\nThe upward flux from layer 0 to layer 1 consists of the sum of two parts:\n\nThe transmitted part of whatever is incident from below (i.e. the part that is not absorbed)\nNew upward emissions from layer 0\n\nWe can write this upward flux from layer 0 to layer 1 as:\n\\[\nU_1 = (1-\\epsilon) \\sigma T_s^4 + \\epsilon \\sigma T_0^4\n\\]\n\n\n4.0.5.7 Beyond Layer 1\nContinuing to follow the same beam, we follow the same logic! A fraction \\(\\epsilon\\) of \\(U_1\\) is absorbed in layer 1, and therefore the transmitted part is \\((1-\\epsilon)U_1\\).\nIncluding new emissions from layer 1, the upwelling flux above layer 1 is\n\\[\nU_2 = (1-\\epsilon) U_1 + \\epsilon \\sigma T_1^4\n\\]\n\n\n4.0.5.8 Outgoing Longwave Radiation\nSince there is no more atmosphere above layer 1, this upwelling beam is our OLR for this model:\n\\[\n\\text{OLR} = U_2 = (1-\\epsilon) U_1 + \\epsilon \\sigma T_1^4\n\\]\nwhich, plugging in the above expression for \\(U_1\\) works out to\n\\[\n\\text{OLR} = (1-\\epsilon)^2 \\sigma T_s^4 + \\epsilon(1-\\epsilon)\\sigma T_0^4 + \\epsilon \\sigma T_1^4\n\\] Here the three terms represent contributions to the total OLR that originate from each of the three levels.\n\n\n4.0.5.9 Limits of large and small absorptivity/emissivity\nThink about the following two questions:\n\nWhat happens to this expression if \\(\\epsilon = 1\\)? What does this represent physically?\n\nWhat about if \\(\\epsilon = 0\\)?\n\nBy allowing the atmosphere to partially absorb emissions from other levels, we now see that the Outgoing Longwave Radiation to space includes emissions from every level - and therefore is affected by temperature at every level!\n\n\n\n4.0.6 Tuning the grey gas model to observations\nIn building our new model we have introduced exactly one parameter, the absorptivity \\(\\epsilon\\) We need to choose a value for \\(\\epsilon\\)\nWe will tune our model so that it reproduces the observed global mean OLR given observed global mean temperatures\n.\n\n4.0.6.1 Global Mean Air Temperature Observations.\nTo get appropriate temperatures for \\(T_s\\), \\(T_0\\), amd \\(T_1\\) we use data from NOAA that we present here a global, annual mean lapse rate plot from NCEP Reanalysis data. This type of plot, where temperature (in ce;sius) is plotted along the horizontal axis) and pressure in hPa is plotted along the vertical axis) is often called a skew-T plot.\n\n\n\n\n\n\n\n\n\nFrom. this we see that the surface temperature (at P = 1000 hPa) is about 288 K:\n\\[\nT_s=288K\n\\]\nand can make reasonable estimates for \\(T_0\\) and \\(T_1\\):\n\\[\nT_0 = 275K\n\\]\nThis is the average temperature for the layer between 1000 and 500 hPa.\nand\n\\[\nT_1 = 230 K\n\\]\nThis is average temperature for the layer between 500 and0 hPa.\n\n\n4.0.6.2 OLR\nFrom measurement, it is found that\n\\[\nOLR = 238.5 \\ \\text{Wm}^{-2}\n\\]\n\n\n4.0.6.3 Solving for \\(\\epsilon\\)\nThe OLR formula for the leaky greenhouse that we derived above is\n\\[\n\\text{OLR} = (1-\\epsilon)^2 \\sigma T_s^4 + \\epsilon(1-\\epsilon)\\sigma T_0^4 + \\epsilon \\sigma T_1^4\n\\]\n\n\n4.0.6.4 Solve this equation graphically\nWe need to do the following:\nWrite an R function that implements this formula The function should accept four input parameters: * The three temperatures \\(T_s\\), \\(T_0\\), and \\(T_1\\) * The emissivity \\(\\epsilon\\)\nUsing this function, make a graph of OLR vs \\(\\epsilon\\) for the observed temperature values \\(T_s = 288\\text{ K}, T_0 = 275\\text{ K}\\) and \\(T_1 = 230\\text{ K}\\)\nFor the graph, \\(\\epsilon\\) should range between 0 and 1.\nFrom your graph, find the approximate value of \\(\\epsilon\\) that gives \\(OLR = 238.5\\)\nThe function:\n\nOLR&lt;-function(epsilon, Ts, T0, T1){\n  sigma &lt;- 5.67e-8\n  OLR &lt;- (1-epsilon)^2 * sigma * Ts^4 + epsilon * (1-epsilon) * sigma * T0^4 + epsilon * sigma * T1^4\n  return(OLR)\n}\n\nSet the values and create a data frame of OLRs vs epsilon in the range epsilon from 0 to 1\n\nTs &lt;- 288\nT0 &lt;- 275\nT1 &lt;- 230\nepsilons &lt;- seq(0,1,0.01) # generates a vector 0.00, 0.01, 0.02,....0.99, 1.00\nOLRs &lt;- OLR(epsilons, Ts, T0, T1) # for each value in epsilons, calculates the OLR\ndf &lt;- tibble(epsilon = epsilons, OLR = OLRs) # combine to a data frame (ggplot needs data frames as input)\n\nPlot these data:\n\ndf |&gt;\n  ggplot(aes(x = epsilon, y = OLR)) +\n  geom_line() +\n  labs(x = bquote(\"Absorptivity\"~epsilon),\n       y = \"OLR\") +\n  scale_x_continuous(limits=c(0,1), breaks=seq(0,1,0.1)) +\n  scale_y_continuous(limits=c(150,400), breaks=seq(160,400,20)) +\n  geom_segment(x=-0.1,y=238.5,xend=0.586,yend=238.5,linetype=\"dashed\",linewidth=0.1) +\n  geom_segment(x=0.586,y=140,xend=0.586,yend=238.5,linetype=\"dashed\",linewidth=0.1) +\n  theme_cowplot()\n\n\n\n\n\n\n\n\nFrom which we could, with some work, determine that \\(\\epsilon \\approx 0.586\\)\nThis is the absorptivity that guarantees that our model reproduces the observed OLR given the observed temperatures.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Simple Climate Model</span>"
+    ]
+  },
+  {
+    "objectID": "PVA_grizzly.html",
+    "href": "PVA_grizzly.html",
+    "title": "5  Grizzly bear PVA example",
+    "section": "",
+    "text": "5.1 PVA for Yellowstone grizzly bears\nFrom a lecture by Kevin Shoemaker\nFigure 5.1\nOur goal is to better understand the future of the grizzly bear population in Yellowstone park, and the processes that may regulate this population!\nLet’s walk through the basic steps in building and running a PVA model:",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Grizzly bear PVA example</span>"
+    ]
+  },
+  {
+    "objectID": "PVA_grizzly.html#pva-for-yellowstone-grizzly-bears",
+    "href": "PVA_grizzly.html#pva-for-yellowstone-grizzly-bears",
+    "title": "5  Grizzly bear PVA example",
+    "section": "",
+    "text": "5.1.0.1 Step 1: life history diagram\nBased on the literature that we have read, we determine that there are four main stages in the grizzly bear life history: cub, yearling, subadult and adult! The adult stage is the only one that is reproductive!\nTherefore, our conceptual life history diagram looks something like this!\n\n\n\n\n\n\n\n\nFigure 5.2\n\n\n\n\n\nYou can clone the base grizzly bear model here. This model has not yet been parameterized!\n\n\n5.1.0.2 Step 2: parameterize!\nLet’s use this table to parameterize the population vital rates in our model!\nThis table actually has two alternative parameterizations, one representing the period from 1983 to 2001, and the other representing the period from 2002-2011.\nRemember that we are not paying any attention to males!\n\n\n\n\n\n\n\n\nFigure 5.3\n\n\n\n\n\nThe table is from this scientific report (alternative link)\nWhat about population size? For any simulation we always need to initialize abundance!\nFrom Schwartz et al 2006 we know that:\n\nAdult females represent approximately a quarter (25%) of the (female0.553) population.\nTotal abundance of adult females in the greater Yellowstone park area was approximately 5 in 1983 and approximately 30 in 2002\n\n\n\n\n\n\n\n\n\nFigure 5.4\n\n\n\n\n\nLet’s use the initial (1983) abundances (all female!) to initialize our model:\nCubs: 5\nYearlings: 5\nSubadults: 5\nAdults: 5\nTake a moment to parameterize the model!\n\n\n5.1.0.3 Step 3: Spatial structure\nWe are ignoring spatial structure for this PVA!\n\n\n5.1.0.4 Step 4: Simulate!\nOkay, let’s run the model!\nAgain, you can clone the base grizzly bear model here if you haven’t already.\n\nTry running the model with the parameterization we discussed above. What do you notice? Is the population growing?\n\nREALITY CHECK:\nQ: Given that the population of adult females is known to have increased to around 30 individuals by the year 2002, is this model realistic??\n\nWhat if we configure the model to run for 100 years? What happens now?\n\nQ: NOW do you think this is biologically realistic? Why or why not?\n\nLet’s change the parameterization to reflect the vital rates observed for the period 2002 to 2011 in the table:\n\n\n\n\n\n\n\n\n\nFigure 5.5\n\n\n\n\n\nIn 2002 the population was more like 30 females- so let’s use the following parameterization!\nCubs: 30\nYearlings: 30\nSubadults: 30\nAdults: 30\nQ: What do you notice about this model? Is it still growing? What about the overall rate of growth of the population?\nQ: Which vital rates changed the most from 1983 to 2002?\nQ: Can you think of any reason for this change?\n\n5.1.0.4.1 Density-dependence\n\nLet’s implement a new process into our model- density-dependence!\n\nWe know that when the adult (female) population size was around 5, yearling survival was around 82%\nWe also know that when the adult (female) population size was around 30, yearling survival dropped to around 54%\nCan you calculate a linear relationship between population size and yearling survival? When abundance increased by 25, yearling survival decreased by a little more than 25% (28% to be exact).\nSLOPE: For each additional individual in the adult population, yearling survival decreased by 1.12.\nINTERCEPT: When there were 5 adults, yearling survival was 81.7%. If there were 0 individuals in the adult population, yearling survival would be \\(81.7 + 1.12\\cdot 5\\), which is 87.6%.\nTo convert back to a fraction, we divide this linear model by 100!\nSo the linear formula for computing yearling survival as a function of adult female abundance should be:\n\\(Surv_{yearling} = \\frac{\\left (  87.6 - 1.12*N_{female} \\right )}{100}\\)\nLet’s implement this density-dependent process in Insightmaker!\n\nCreate a [Link] between female abundance and yearling survival.\nOpen the equation editor for yearling survival, and input the linear equation above!\n\nRun the model! What do you notice?\nQ: What is the carrying capacity of this population? NOTE: you may need to run the model for longer than 100 years! NOTE: this is an emergent property of our new model!\nQ: Do you notice an oscillatory pattern in abundance over time? NOTE: this is also an emergent property of our new model!\nQ: Why is this type of model called density-dependent?\nNOTE: if necessary, you can clone a density-dependent version of the grizzly model here\n\n\n\n5.1.1 Grizzly bear exercise\nAnswer the following questions:\n\nRun the grizzly bear PVA with and without the density-dependence process. In each case, what is the extinction risk after 100 years? In each case (with and without density-dependence), what is the approximate 95% confidence interval for the total population abundance after 100 years? Under which scenario is the conservation outlook best for grizzly bears in Yellowstone park?\nFor the density-independent model, what is the extinction risk if you changed yearling survival to its lower confidence limit in the above table (from 2002-2011)? Does the parameter uncertainty in the above table make a difference for the conservation outlook for this population?? NOTE: remember to change yearling survival back to 0.539 for the density-independent model!\nIn each case (with and without density-dependence), what is the extinction risk if you changed the initial abundance in each stage to 2? Given that a viable population is defined as a risk of extinction of &lt; 10% over 100 years, can you identify a minimum viable population for this population?\n\nHELPFUL HINTS:\n\nFor the density-independent scenario, set the yearling survival rate to 0.54 – the value estimated from 2002 to 2011.\nAll parameters aside from yearling survival should be the same between the two scenarios (so that the presence/absence of the density-dependence process is the only difference between the scenarios). I suggest you use all parameters estimated for the period 2002 to 2011, just to be consistent!\nFor both scenarios, set the initial abundance to 5 for each stage (the numbers observed inside the park in 1983).\nUse the “sensitivity testing” option in the “Tools” menu to run multiple simulations (&gt;100 replicates). You can assess extinction risk using the following formula:\n\n\\(\\frac{extinctions}{replicates}\\)\nWhere extinctions is the total number of replicates where the abundance declined to zero, and replicates is the total number of independent simulation replicates you ran. Similarly, you can assess the probability of failing to meet an important conervation criterion (e.g., population remaining above MVP) as the fraction of replicates that failed to meet the specified criterion.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Grizzly bear PVA example</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "Milne, Henry, and Forbes W. Robertson. 1965. “Polymorphisms in Egg\nAlbumen Protein and Behaviour in the Eider Duck.” Nature\n205: 367–69.",
+    "crumbs": [
+      "References"
+    ]
+  }
+]
